@@ -1,18 +1,18 @@
 {
- "fecha": "29/11/2026",
- "hora": "04:14 p. m.",
- "leidos": 690,
- "cambiaron": 3,
- "conTalles": 617,
- "fallaron": 13,
+ "fecha": "30/11/2026",
+ "hora": "09:07 p. m.",
+ "leidos": 688,
+ "cambiaron": 32,
+ "conTalles": 615,
+ "fallaron": 12,
  "borrados": 2,
- "coloresFecha": "29/11/2026",
+ "coloresFecha": "30/11/2026",
  "colores": {
-  "leidos": 465,
-  "borrados": 2,
-  "sinStock": 8,
-  "fallaron": 3,
-  "fecha": "29/11/2026"
+  "leidos": 475,
+  "borrados": 1,
+  "sinStock": 3,
+  "fallaron": 1,
+  "fecha": "30/11/2026"
  },
  "errores": [
   "saucony-guide-18 · Naka Outdoors: no encontré el precio en la página",
@@ -25,13 +25,12 @@
   "saucony-endorphin-pro-5 · Gostore: no encontré el precio en la página",
   "new-balance-fuelcell-rebel-v5 · New Balance: no encontré el precio en la página",
   "adidas-duramo-sl-2 · Solo Deportes: no encontré el precio en la página",
-  "hoka-clifton-10 · Gostore: no encontré el precio en la página",
   "hoka-bondi-9 · Gostore: no encontré el precio en la página",
   "saucony-xodus-ultra-4 · Open Sports: no encontré el precio en la página"
  ],
  "borradosL": [
-  "asics-novablast-5 · Universo Aventura Mujer: HTTP 404 · la página dice que no existe (y muestra otros productos)",
-  "on-cloudsurfer-next · NewSport Mujer: HTTP 404 · producto no encontrado"
+  "hoka-clifton-10 · Universo Aventura Mujer: HTTP 404 · la página dice que no existe (y muestra otros productos)",
+  "nike-zegama-2 · NewSport Mujer: HTTP 404 · producto no encontrado"
  ],
  "sinStock": [
   "adidas-adizero-evo-sl · Dexter",
@@ -43,11 +42,11 @@
   "nike-invincible-3 · Dexter",
   "nike-zoom-fly-5 · Dexter",
   "nike-vaporfly-3 · Dexter",
-  "nike-vaporfly-3 · Dexter",
   "asics-novablast-5 · Stock Center",
+  "nike-vaporfly-3 · Dexter",
+  "saucony-xodus-ultra-4 · TodoTrail",
   "adidas-adizero-boston-13 · Dexter",
   "adidas-supernova-rise-3 · Dexter",
-  "saucony-xodus-ultra-4 · TodoTrail",
   "asics-novablast-5 · Dexter",
   "asics-gel-nimbus-27 · Dexter",
   "asics-gel-kayano-32 · Dexter",
@@ -58,11 +57,11 @@
   "asics-gel-excite-11 · Stock Center",
   "nike-pegasus-41 · Stock Center",
   "adidas-ultraboost-5 · Stock Center",
+  "nike-zegama-2 · Stock Center",
   "brooks-ghost-15 · Dexter",
   "brooks-ghost-15 · Dexter",
   "brooks-glycerin-20 · Dexter",
   "brooks-adrenaline-gts-23 · Dexter",
-  "nike-zegama-2 · Stock Center",
   "brooks-launch-10 · Dexter",
   "brooks-hyperion · Dexter",
   "under-armour-velociti-3 · Dexter",

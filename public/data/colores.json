@@ -18,7 +18,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -48,7 +48,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -62,7 +62,7 @@
    "url": "https://voraxrunning.com.ar/productos/asics-gel-kayano-32-1tc7e/",
    "precio": 302700,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -83,7 +83,7 @@
    "url": "https://voraxrunning.com.ar/productos/asics-gel-kayano-32-1ee3d/",
    "precio": 302700,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -114,13 +114,13 @@
    "foto": "fotos/asics-gel-kayano-32/c-dbd9b377.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-gel-kayano-32-mujer/AS1012B838101.html",
-   "precio": 319999,
+   "precio": 279999,
    "nota": "Mujer",
    "talles": [
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -128,7 +128,8 @@
      "precio": 319999,
      "nota": "Mujer"
     }
-   ]
+   ],
+   "antes": 319999
   }
  ],
  "nike-pegasus-41": [
@@ -145,11 +146,10 @@
    "antes": 279999,
    "nota": "Hombre",
    "talles": [
-    "41",
-    "41.5"
+    "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -168,14 +168,14 @@
    "foto": "fotos/nike-pegasus-41/c-d41b4c88.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-nike-pegasus-41-mujer/NIFD2723-605.html",
-   "precio": 159999,
+   "precio": 189999,
    "antes": 279999,
    "nota": "Mujer",
    "talles": [
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -202,7 +202,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -341,7 +341,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-air-zoom-pegasus-411/",
    "precio": 283800,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -369,7 +369,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -433,7 +433,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -447,7 +447,7 @@
    "url": "https://voraxrunning.com.ar/productos/hoka-one-one-clifton-10-1ugpi/",
    "precio": 302700,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -468,7 +468,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -495,7 +495,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -543,7 +543,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -577,7 +577,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -605,7 +605,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -624,13 +624,12 @@
     "40",
     "41",
     "41.5",
-    "42",
     "43",
     "43.5",
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -655,7 +654,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -677,7 +676,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -710,7 +709,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -751,7 +750,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -763,7 +762,7 @@
    "foto": "fotos/adidas-adizero-evo-sl/c-82bd3985.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-adidas-adizero-evo-sl-mujer/ADJR4729.html",
-   "precio": 279999,
+   "precio": 249999,
    "nota": "Mujer",
    "talles": [
     "37.5",
@@ -771,8 +770,9 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 279999
   },
   {
    "n": "Gris y blanco",
@@ -801,7 +801,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -818,7 +818,7 @@
    "precio": 286500,
    "antes": 300500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -852,7 +852,7 @@
    "precio": 286500,
    "antes": 300500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -886,7 +886,7 @@
    "precio": 287500,
    "antes": 301500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -910,7 +910,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -951,7 +951,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -986,7 +986,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -1014,7 +1014,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -1042,6 +1042,7 @@
    "precio": 309999,
    "nota": "Mujer",
    "talles": [
+    "35",
     "35.5",
     "36",
     "36.5",
@@ -1054,7 +1055,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -1074,7 +1075,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -1099,7 +1100,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -1122,7 +1123,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1159,7 +1160,7 @@
     "46.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Sporting",
@@ -1192,7 +1193,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-pegasus-plus-zuj6c/",
    "precio": 296600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1233,7 +1234,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -1257,7 +1258,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -1283,7 +1284,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -1358,7 +1359,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-vomero-18/",
    "precio": 280400,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1407,7 +1408,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -1427,13 +1428,11 @@
     "37",
     "38",
     "38.5",
-    "40",
-    "40.5",
     "41",
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -1460,7 +1459,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -1483,7 +1482,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-plus-kekv3/",
    "precio": 321500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1517,7 +1516,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -1555,7 +1554,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -1582,7 +1581,7 @@
    "foto": "fotos/nike-structure-26/c-9106cc09.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-nike-structure-26-mujer/NIHJ1101-601.html",
-   "precio": 179999,
+   "precio": 209999,
    "antes": 299999,
    "nota": "Mujer",
    "talles": [
@@ -1591,7 +1590,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -1629,7 +1628,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -1732,7 +1731,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -1754,7 +1753,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -1874,7 +1873,7 @@
     "34.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1901,7 +1900,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoomx-invincible-run-flyknit-3/",
    "precio": 283400,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1946,7 +1945,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoomx-invincible-run-flyknit-33/",
    "precio": 283400,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -1960,7 +1959,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoomx-invincible-run-flyknit-36/",
    "precio": 283400,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -1989,7 +1988,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-fly-5/",
    "precio": 281900,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2003,7 +2002,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-fly-51/",
    "precio": 281900,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -2036,7 +2035,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-fly-52/",
    "precio": 281900,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -2066,7 +2065,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -2080,7 +2079,7 @@
    "foto": "fotos/adidas-adizero-sl-2/c-f4fdc8c9.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-adidas-adizero-sl2-hombre/ADJQ3130.html",
-   "precio": 149999,
+   "precio": 169999,
    "antes": 249999,
    "nota": "Hombre",
    "talles": [
@@ -2088,7 +2087,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2117,7 +2116,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2144,11 +2143,10 @@
     "37.5",
     "38",
     "38.5",
-    "39",
-    "39.5"
+    "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2187,7 +2185,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2217,7 +2215,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2259,7 +2257,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2306,7 +2304,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2325,15 +2323,16 @@
    "foto": "fotos/adidas-adizero-sl-2/c-c5a85c18.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-adidas-adizero-sl2-mujer/ADJQ3124.html",
-   "precio": 249999,
+   "precio": 219999,
    "nota": "Mujer",
    "talles": [
     "38",
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 249999
   }
  ],
  "adidas-adizero-boston-13": [
@@ -2376,7 +2375,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-boston-13/",
    "precio": 276920,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Sporting",
@@ -2401,7 +2400,7 @@
     "34.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -2426,7 +2425,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -2466,7 +2465,7 @@
     "38"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2478,7 +2477,7 @@
    "foto": "fotos/adidas-adizero-boston-13/c-f730a59d.webp",
    "tienda": "Sporting",
    "url": "https://www.sporting.com.ar/zapatillas-adidas-adizero-boston 13-de-hombre-6kh8861-000/p",
-   "precio": 299999,
+   "precio": 254999,
    "nota": "Hombre",
    "talles": [
     "40",
@@ -2489,8 +2488,9 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 299999
   }
  ],
  "adidas-supernova-rise-3": [
@@ -2503,7 +2503,7 @@
    "foto": "fotos/adidas-supernova-rise-3/c-0e4cacd5.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-adidas-supernova-rise-3-hombre/ADJP8689.html",
-   "precio": 167999,
+   "precio": 189999,
    "antes": 279999,
    "nota": "Hombre",
    "talles": [
@@ -2511,7 +2511,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2564,7 +2564,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -2601,13 +2601,13 @@
    "foto": "fotos/adidas-supernova-rise-3/c-fbee70e4.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-adidas-supernova-rise-3-mujer/ADKK1203.html",
-   "precio": 279999,
+   "precio": 249999,
    "nota": "Mujer",
    "talles": [
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2615,7 +2615,8 @@
      "precio": 279999,
      "nota": "Mujer"
     }
-   ]
+   ],
+   "antes": 279999
   },
   {
    "n": "Azul y gris",
@@ -2636,7 +2637,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -2671,7 +2672,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2685,7 +2686,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-supernova-rise-3-1cb37/",
    "precio": 286200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -2701,7 +2702,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-adios-pro-5-13krz/",
    "precio": 307200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -2740,7 +2741,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-adios-pro-5-1qsmh/",
    "precio": 307200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -2773,7 +2774,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-adios-pro-5-17px7/",
    "precio": 307200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -2794,7 +2795,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-adios-pro-5-mlt01/",
    "precio": 307200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2808,7 +2809,7 @@
    "url": "https://voraxrunning.com.ar/productos/adidas-adizero-adios-pro-5-1vv2p/",
    "precio": 307200,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2833,7 +2834,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2877,7 +2878,6 @@
    "tienda": "Open Sports",
    "url": "https://www.opensports.com.ar/zapatillas-adidas-adizero-adios-pro-5-ki8294.html",
    "precio": 549999,
-   "antes": null,
    "nota": "",
    "talles": [
     "41",
@@ -2886,7 +2886,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "29/11/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -2900,14 +2900,14 @@
    "foto": "fotos/adidas-duramo-sl-2/c-2fbe7c07.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-adidas-duramo-sl2-mujer/ADIH8227.html",
-   "precio": 97999,
+   "precio": 109999,
    "antes": 139999,
    "nota": "Mujer",
    "talles": [
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -2941,7 +2941,7 @@
    "foto": "fotos/adidas-duramo-sl-2/c-74131fb7.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-adidas-duramo-sl-2-mujer/ADJP9220.html",
-   "precio": 111999,
+   "precio": 124999,
    "antes": 139999,
    "nota": "Mujer",
    "talles": [
@@ -2949,7 +2949,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -2978,7 +2978,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3001,7 +3001,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3020,7 +3020,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -3065,11 +3065,10 @@
     "36",
     "37.5",
     "38",
-    "39.5",
-    "40"
+    "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3100,7 +3099,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3121,7 +3120,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3133,14 +3132,15 @@
    "foto": "fotos/adidas-duramo-sl-2/c-c9ed75ba.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-adidas-duramo-sl-2-hombre/ADIH8215.html",
-   "precio": 139999,
+   "precio": 124999,
    "nota": "Hombre",
    "talles": [
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 139999
   }
  ],
  "asics-novablast-5": [
@@ -3177,7 +3177,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3196,13 +3196,13 @@
    "foto": "fotos/asics-novablast-5/c-9bffb9dc.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-novablast-5-mujer/AS1012B765701.html",
-   "precio": 319999,
+   "precio": 279999,
    "nota": "Mujer",
    "talles": [
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3210,7 +3210,8 @@
      "precio": 319999,
      "nota": "Mujer"
     }
-   ]
+   ],
+   "antes": 319999
   },
   {
    "n": "Blanco y azul",
@@ -3221,14 +3222,15 @@
    "foto": "fotos/asics-novablast-5/c-06cd3ddb.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-asics-novablast-5-w-mujer/AS1012B765402.html",
-   "precio": 319999,
+   "precio": 279999,
    "nota": "Mujer",
    "talles": [
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 319999
   }
  ],
  "asics-gel-nimbus-27": [
@@ -3248,7 +3250,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3266,7 +3268,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Run & Bike",
@@ -3427,7 +3429,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -3594,7 +3596,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3617,7 +3619,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -3631,13 +3633,13 @@
    "foto": "fotos/asics-superblast-2/c-7f0c6e7a.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-superblast-2/AS1013A142401.html",
-   "precio": 449999,
+   "precio": 399999,
    "nota": "",
    "talles": [
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3645,7 +3647,8 @@
      "precio": 449999,
      "nota": "Unisex"
     }
-   ]
+   ],
+   "antes": 449999
   }
  ],
  "asics-magic-speed-4": [],
@@ -3665,7 +3668,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -3685,7 +3688,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3703,7 +3706,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -3726,7 +3729,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3751,7 +3754,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -3774,12 +3777,11 @@
    "nota": "",
    "talles": [
     "39.5",
-    "41.5",
     "42",
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -3797,7 +3799,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -3823,10 +3825,11 @@
    "antes": 180900,
    "nota": "Hombre",
    "talles": [
+    "43.5",
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Sporting",
@@ -3864,7 +3867,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3895,7 +3898,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -3918,7 +3921,7 @@
    "url": "https://voraxrunning.com.ar/productos/saucony-endorin-pro-5-i3y1r/",
    "precio": 296500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -3955,7 +3958,7 @@
     "37"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -3995,7 +3998,7 @@
     "10.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -4023,7 +4026,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -4074,7 +4077,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4093,7 +4096,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4109,11 +4112,12 @@
    "nota": "Hombre",
    "talles": [
     "39.5",
+    "40",
     "43.5",
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4131,7 +4135,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -4173,7 +4177,7 @@
    "foto": "fotos/puma-deviate-nitro-4/c-a88a4e88.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-puma-deviate-nitro-4-mujer/PU312124-04.html",
-   "precio": 202999,
+   "precio": 229999,
    "antes": 289999,
    "nota": "Mujer",
    "talles": [
@@ -4184,7 +4188,7 @@
     "38"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4209,7 +4213,7 @@
    "foto": "fotos/puma-deviate-nitro-4/c-f6fa2536.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-puma-deviate-nitro-4-mujer/PU312124-09.html",
-   "precio": 202999,
+   "precio": 229999,
    "antes": 289999,
    "nota": "Mujer",
    "talles": [
@@ -4218,7 +4222,7 @@
     "37"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4242,11 +4246,10 @@
    "nota": "Hombre",
    "talles": [
     "39.5",
-    "41.5",
-    "43"
+    "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4282,7 +4285,7 @@
     "38"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -4383,7 +4386,7 @@
    "foto": "fotos/puma-deviate-nitro-4/c-312a43e0.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-puma-deviate-nitro-4-hombre/PU312906-01.html",
-   "precio": 289999,
+   "precio": 259999,
    "nota": "Hombre",
    "talles": [
     "41",
@@ -4393,8 +4396,9 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 289999
   }
  ],
  "puma-magmax-nitro-2": [
@@ -4418,7 +4422,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4468,7 +4472,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4496,7 +4500,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -4526,14 +4530,13 @@
    "talles": [
     "40.5",
     "41",
-    "41.5",
     "42",
+    "42.5",
     "43",
-    "43.5",
-    "44"
+    "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4582,7 +4585,7 @@
     "38"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4606,7 +4609,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4655,7 +4658,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4683,7 +4686,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4763,7 +4766,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4806,7 +4809,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4824,7 +4827,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -4851,7 +4854,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -4872,7 +4875,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -4908,7 +4911,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -4973,7 +4976,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -5006,7 +5009,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -5054,7 +5057,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -5081,7 +5084,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -5112,7 +5115,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -5161,7 +5164,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5183,7 +5186,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5210,7 +5213,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5233,7 +5236,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -5264,7 +5267,7 @@
     "46.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5285,7 +5288,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5305,7 +5308,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5336,7 +5339,7 @@
     "46.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5361,7 +5364,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5383,7 +5386,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5404,7 +5407,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5425,7 +5428,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5446,7 +5449,7 @@
     "42"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5466,7 +5469,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5484,7 +5487,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5508,7 +5511,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5528,7 +5531,7 @@
     "36"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5552,7 +5555,7 @@
     "37"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5718,7 +5721,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5732,14 +5735,13 @@
    "foto": "fotos/under-armour-infinite-elite/c-f4edee87.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-under-armour-infinite-elite-mujer/UA3027199-004.html",
-   "precio": 64999,
-   "antes": 219999,
+   "precio": 219999,
    "nota": "Mujer",
    "talles": [
     "34.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -5772,7 +5774,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -5793,7 +5795,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -5818,7 +5820,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -5850,7 +5852,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -5875,7 +5877,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -5893,7 +5895,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -5924,7 +5926,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -6005,7 +6007,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -6077,7 +6079,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6089,14 +6091,15 @@
    "foto": "fotos/asics-gel-excite-11/c-539d2e3c.webp",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-asics-gel-excite-11-mujer/AS1012B861700.html",
-   "precio": 209999,
+   "precio": 179999,
    "nota": "Mujer",
    "talles": [
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 209999
   }
  ],
  "asics-dynablast-5": [
@@ -6170,7 +6173,7 @@
    "foto": "fotos/asics-dynablast-5/c-6f2ffff3.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-dynablast-5-hombre/AS1011B983401.html",
-   "precio": 279999,
+   "precio": 249999,
    "nota": "Hombre",
    "talles": [
     "40.5",
@@ -6181,7 +6184,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6189,7 +6192,8 @@
      "precio": 279999,
      "nota": "Hombre"
     }
-   ]
+   ],
+   "antes": 279999
   }
  ],
  "nike-pegasus-premium": [
@@ -6202,14 +6206,14 @@
    "foto": "fotos/nike-pegasus-premium/c-f0c90975.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-nike-pegasus-premium-mujer/NIHQ2593-602.html",
-   "precio": 269999,
+   "precio": 309999,
    "antes": 449999,
    "nota": "Mujer",
    "talles": [
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6236,7 +6240,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-pegasus-premium/",
    "precio": 323500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -6264,7 +6268,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6285,7 +6289,7 @@
     "36"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -6306,7 +6310,7 @@
    "foto": "fotos/nike-quest-6/c-0957ed82.webp",
    "tienda": "Stock Center",
    "url": "https://www.stockcenter.com.ar/zapatillas-running-nike-quest-6-mujer/NIFD6034-108.html",
-   "precio": 109999,
+   "precio": 124999,
    "antes": 179999,
    "nota": "Mujer",
    "talles": [
@@ -6314,7 +6318,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6346,7 +6350,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6366,11 +6370,10 @@
     "39",
     "39.5",
     "42",
-    "43",
-    "44"
+    "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6391,7 +6394,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6461,7 +6464,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6586,7 +6589,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6608,16 +6611,13 @@
    "precio": 139999,
    "nota": "Mujer",
    "talles": [
-    "35",
-    "36",
-    "36.5",
     "37.5",
     "38",
     "38.5",
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6654,7 +6654,7 @@
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6681,7 +6681,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -6705,7 +6705,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -6733,7 +6733,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -6795,7 +6795,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -6845,7 +6845,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -7042,7 +7042,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Solo Deportes",
@@ -7096,7 +7096,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7118,7 +7118,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7204,7 +7204,7 @@
     "36"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Stock Center",
@@ -7227,7 +7227,6 @@
    "antes": 274999,
    "nota": "Hombre",
    "talles": [
-    "39.5",
     "42",
     "43",
     "43.5",
@@ -7235,7 +7234,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -7261,7 +7260,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -7281,7 +7280,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7380,7 +7379,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -7512,7 +7511,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -7582,7 +7581,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -7609,7 +7608,7 @@
     "34.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7635,7 +7634,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -7664,7 +7663,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -7686,7 +7685,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -7717,7 +7716,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -7744,7 +7743,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -7765,7 +7764,7 @@
     "37"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -7797,7 +7796,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7811,7 +7810,7 @@
    "url": "https://voraxrunning.com.ar/productos/asics-gel-trabuco-13-1s6mx/",
    "precio": 317600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -7844,7 +7843,7 @@
    "url": "https://voraxrunning.com.ar/productos/asics-gel-trabuco-13-lr1v6/",
    "precio": 317600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -7880,7 +7879,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -7895,12 +7894,11 @@
    "precio": 319900,
    "nota": "Hombre",
    "talles": [
-    "41",
     "42",
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -7925,7 +7923,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -7996,7 +7994,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -8023,7 +8021,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -8061,7 +8059,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8077,11 +8075,10 @@
    "antes": 184900,
    "nota": "Hombre",
    "talles": [
-    "9",
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8114,7 +8111,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -8140,7 +8137,7 @@
     "10.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8161,7 +8158,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -8190,7 +8187,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -8219,7 +8216,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -8260,7 +8257,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -8294,7 +8291,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Sporting",
@@ -8331,7 +8328,7 @@
     "36.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -8375,7 +8372,7 @@
     "9"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8403,7 +8400,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8423,7 +8420,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8463,7 +8460,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8485,7 +8482,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8505,7 +8502,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8527,7 +8524,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8554,7 +8551,7 @@
     "39.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8577,7 +8574,7 @@
     "13"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8600,7 +8597,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8622,7 +8619,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8643,7 +8640,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8664,7 +8661,7 @@
     "36"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8693,7 +8690,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8715,7 +8712,7 @@
     "12"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -8746,7 +8743,7 @@
     "6"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8764,7 +8761,7 @@
     "10.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8786,7 +8783,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8805,7 +8802,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8826,7 +8823,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8847,7 +8844,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -8880,7 +8877,7 @@
    "url": "https://voraxrunning.com.ar/productos/hoka-skyflow-rukod/",
    "precio": 299800,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8894,7 +8891,7 @@
    "url": "https://voraxrunning.com.ar/productos/hoka-skyflow-al0if/",
    "precio": 299800,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -8914,7 +8911,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -8955,7 +8952,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8978,7 +8975,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -8997,7 +8994,7 @@
     "8"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -9034,7 +9031,7 @@
     "13"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -9067,7 +9064,7 @@
     "36.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -9090,7 +9087,7 @@
     "13"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -9166,7 +9163,7 @@
    "url": "https://voraxrunning.com.ar/productos/hoka-one-one-mafate-5-6tdbc/",
    "precio": 319600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -9187,7 +9184,7 @@
    "url": "https://voraxrunning.com.ar/productos/hoka-one-one-mafate-5-1q75q/",
    "precio": 319600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -9213,7 +9210,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9230,11 +9227,12 @@
    "talles": [
     "41",
     "41.5",
+    "42",
     "42.5",
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -9262,7 +9260,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9278,14 +9276,13 @@
    "nota": "",
    "talles": [
     "38.5",
-    "39",
     "39.5",
     "40.5",
     "41",
     "41.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9304,7 +9301,7 @@
     "12"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9325,7 +9322,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -9346,7 +9343,7 @@
     "9"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9365,7 +9362,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9385,7 +9382,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -9410,7 +9407,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Naka Outdoors",
@@ -9438,7 +9435,7 @@
     "38.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -9502,7 +9499,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9521,7 +9518,7 @@
     "6.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -9548,7 +9545,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -9584,7 +9581,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9613,7 +9610,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -9647,7 +9644,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -9715,7 +9712,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -9766,7 +9763,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9791,7 +9788,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -9825,7 +9822,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Universo Aventura",
@@ -9862,7 +9859,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 189999
   },
@@ -9882,7 +9879,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -9907,7 +9904,7 @@
     "40"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -9928,7 +9925,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -9957,7 +9954,7 @@
     "9"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -9987,7 +9984,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -10015,7 +10012,7 @@
     "6.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10034,7 +10031,7 @@
     "12"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10057,7 +10054,7 @@
     "6"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10080,7 +10077,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -10123,7 +10120,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -10182,7 +10179,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -10214,7 +10211,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -10241,7 +10238,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10264,7 +10261,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10286,7 +10283,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -10312,7 +10309,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10333,7 +10330,7 @@
     "7"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10355,7 +10352,7 @@
     "12"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10374,7 +10371,7 @@
     "6"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10392,7 +10389,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10415,7 +10412,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10458,7 +10455,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -10483,7 +10480,7 @@
    "foto": "fotos/nike-winflo-11/c-9c73e50d.webp?v=de5716c8",
    "tienda": "Dexter",
    "url": "https://www.dexter.com.ar/zapatillas-running-nike-air-winflo-11-hombre/NIFJ9509-010.html",
-   "precio": 199999,
+   "precio": 179999,
    "nota": "Hombre",
    "talles": [
     "37.5",
@@ -10495,8 +10492,9 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
-   "otras": []
+   "fecha": "02/12/2026",
+   "otras": [],
+   "antes": 199999
   },
   {
    "n": "Negro oscuro",
@@ -10520,7 +10518,7 @@
     "45.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10542,7 +10540,7 @@
     "42.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10560,11 +10558,10 @@
    "nota": "Hombre",
    "talles": [
     "39.5",
-    "41.5",
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10606,7 +10603,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -10634,7 +10631,7 @@
     "37.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10661,7 +10658,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10677,7 +10674,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-premiun7/",
    "precio": 332100,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10691,7 +10688,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-premiun4/",
    "precio": 332100,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10705,7 +10702,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-premiun5/",
    "precio": 332100,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -10738,7 +10735,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-premiun8/",
    "precio": 332500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -10771,7 +10768,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-zoom-vomero-premiun3/",
    "precio": 332700,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10787,7 +10784,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-pegasus-acg-trail-n3gpa/",
    "precio": 296600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10801,7 +10798,7 @@
    "url": "https://voraxrunning.com.ar/productos/nike-pegasus-acg-trail-109s1/",
    "precio": 296600,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -10838,7 +10835,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10861,7 +10858,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -10882,7 +10879,7 @@
     "10.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -10909,7 +10906,7 @@
     "8"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -10944,7 +10941,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -10970,7 +10967,7 @@
     "12.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -10997,7 +10994,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -11024,7 +11021,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11042,7 +11039,7 @@
     "36.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11066,7 +11063,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -11100,7 +11097,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11121,7 +11118,7 @@
     "10.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Sporting",
@@ -11151,7 +11148,7 @@
     "43.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -11180,7 +11177,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11198,7 +11195,7 @@
     "7"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11221,7 +11218,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11240,7 +11237,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11265,7 +11262,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Saucony Argentina",
@@ -11308,7 +11305,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11324,7 +11321,7 @@
    "url": "https://voraxrunning.com.ar/productos/saucony-endorphin-pro-4-qc26h/",
    "precio": 289500,
    "nota": "",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Vorax Running",
@@ -11358,7 +11355,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11382,7 +11379,7 @@
     "13"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11404,7 +11401,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11426,7 +11423,7 @@
     "8.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11448,7 +11445,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11470,7 +11467,7 @@
     "11"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11493,7 +11490,7 @@
     "8"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -11523,7 +11520,7 @@
     "11.5"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "TodoTrail",
@@ -11559,7 +11556,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -11588,7 +11585,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -11619,7 +11616,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11638,7 +11635,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11657,7 +11654,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11682,7 +11679,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11712,7 +11709,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11739,7 +11736,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11766,7 +11763,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 229999
   },
@@ -11797,7 +11794,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 229999
   }
@@ -11830,7 +11827,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11850,7 +11847,7 @@
     "35.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11874,7 +11871,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -11900,7 +11897,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -11931,7 +11928,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 269999
   },
@@ -11959,7 +11956,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 269999
   }
@@ -11989,7 +11986,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Gostore",
@@ -12034,7 +12031,7 @@
     "39"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12051,10 +12048,13 @@
    "talles": [
     "35",
     "35.5",
+    "37",
+    "37.5",
+    "38",
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -12091,7 +12091,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -12127,7 +12127,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12154,7 +12154,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12181,7 +12181,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12212,7 +12212,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12243,7 +12243,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12267,7 +12267,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "NewSport",
@@ -12299,7 +12299,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -12332,7 +12332,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -12366,7 +12366,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12381,7 +12381,7 @@
    "url": "https://salomonstore.com.ar/products/pulsar-ls-tee-w",
    "precio": 36999,
    "nota": "Mujer",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12400,7 +12400,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 179999
   },
@@ -12431,7 +12431,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12458,7 +12458,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12480,7 +12480,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -12506,7 +12506,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -12567,7 +12567,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12592,7 +12592,8 @@
    ],
    "sistema": "AR",
    "fecha": "01/12/2026",
-   "otras": []
+   "otras": [],
+   "sinStock": true
   }
  ],
  "salomon-ultra-flow-2-gtx": [
@@ -12618,7 +12619,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 239999
   },
@@ -12637,7 +12638,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -12666,10 +12667,11 @@
     "39",
     "44.5",
     "45",
+    "46",
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12689,7 +12691,8 @@
    ],
    "sistema": "AR",
    "fecha": "01/12/2026",
-   "otras": []
+   "otras": [],
+   "sinStock": true
   },
   {
    "n": "Azul marino y gris",
@@ -12711,7 +12714,7 @@
     "12"
    ],
    "sistema": "US",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12731,7 +12734,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 249999
   },
@@ -12757,7 +12760,7 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12781,7 +12784,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -12803,7 +12806,8 @@
    ],
    "sistema": "AR",
    "fecha": "01/12/2026",
-   "otras": []
+   "otras": [],
+   "sinStock": true
   },
   {
    "n": "Negro y gris",
@@ -12826,7 +12830,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12853,7 +12857,7 @@
     "47"
    ],
    "sistema": "AR",
-   "fecha": "30/11/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -12861,8 +12865,7 @@
      "precio": 169999,
      "nota": ""
     }
-   ],
-   "sinStock": true
+   ]
   },
   {
    "n": "Negro y gris",
@@ -12880,7 +12883,7 @@
     "35"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Open Sports",
@@ -12906,7 +12909,7 @@
     "44.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -12979,7 +12982,7 @@
     "40.5"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Salomon Argentina",
@@ -13010,9 +13013,8 @@
     "46"
    ],
    "sistema": "AR",
-   "fecha": "30/11/2026",
-   "otras": [],
-   "sinStock": true
+   "fecha": "02/12/2026",
+   "otras": []
   }
  ],
  "kiprun-kipcore": [
@@ -13039,7 +13041,7 @@
     "47"
    ],
    "sistema": "EU",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -13062,7 +13064,7 @@
     "41"
    ],
    "sistema": "EU",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [],
    "antes": 139900
   }
@@ -13084,7 +13086,7 @@
     "39"
    ],
    "sistema": "EU",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],
@@ -13113,7 +13115,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -13180,7 +13182,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -13220,7 +13222,7 @@
     "43"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -13257,7 +13259,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -13289,7 +13291,7 @@
     "45"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": [
     {
      "tienda": "Dexter",
@@ -13319,7 +13321,7 @@
     "41"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   },
   {
@@ -13343,7 +13345,7 @@
     "44"
    ],
    "sistema": "AR",
-   "fecha": "01/12/2026",
+   "fecha": "02/12/2026",
    "otras": []
   }
  ],

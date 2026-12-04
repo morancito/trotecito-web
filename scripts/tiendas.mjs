@@ -247,7 +247,15 @@ export async function leer(url) {
   if (/cdn\.shopify\.com|\/cdn\/shop\/|Shopify\.(theme|shop)|shopify-digital-wallet/.test(h)) { try { return await shopify(url); } catch {} }
   if (/\/mobify\/bundle\//.test(h)) { const r = pwaKit(h); if (r) return r; }
   if (/nubixstore/i.test(h)) { const r = nubix(h); if (r) return r; }
-  const r = leerHtml(h);
+  let r;
+  try { r = leerHtml(h); }
+  catch (e) {
+    /* sin precio pero la página dice que no hay stock (Magento: "item_stock_status":"Out of stock" con precio 0; Nubix: "NO DISPONIBLE"
+       sin curva de talles; schema.org OutOfStock): es "sin stock", no un error de lectura */
+    if (/no encontré el precio/.test(e.message) && (/"item_stock_status"\s*:\s*"Out of stock"/i.test(h) || /schema\.org\/OutOfStock/i.test(h)
+        || (/nubixstore/i.test(h) && !/var stock = \{/.test(h) && /NO DISPONIBLE/.test(h)))) return { sinStock: true };
+    throw e;
+  }
   if (/demandware/i.test(h) && !r.sinStock) { Object.assign(r, await tallesSfcc(url, h)); if (r.talles && !r.talles.length) r.sinStock = true; }
   return r;
 }

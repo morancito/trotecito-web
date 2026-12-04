@@ -4,13 +4,16 @@ name: Actualizar precios
 # Cloudflare ve el cambio en main y publica el sitio solo.
 # Arranca de dos maneras:
 #  - apenas termina "Importar precios manuales" (lo dispara el programa de la compu a las 08:30 y 12:30): es puntual;
-#  - por horario (08:07 y 12:07 de Argentina), como respaldo. GitHub arranca las programadas con atraso, a veces
-#    de varias horas; si ya hubo una actualización hace menos de 5 horas, la programada no hace nada.
+#  - por horario, como respaldo: cuatro horarios (08:07, 12:07, 16:07 y 20:07 de Argentina) porque GitHub arranca las
+#    programadas con horas de atraso y a veces se saltea alguna. Si ya hubo una actualización de precios hace menos de
+#    5 horas (se mira el último commit "Precios del", no la última corrida: una corrida que se salteó no cuenta), no hace nada.
 # También se puede correr a mano desde la pestaña Actions.
 on:
   schedule:
     - cron: "7 11 * * *"
     - cron: "7 15 * * *"
+    - cron: "7 19 * * *"
+    - cron: "7 23 * * *"
   workflow_run:
     workflows: ["Importar precios manuales"]
     types: [completed]
@@ -34,7 +37,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ult=$(gh run list -R "$GITHUB_REPOSITORY" --workflow precios.yml --status success -L 1 --json createdAt -q '.[0].createdAt')
+          ult=$(gh api "repos/$GITHUB_REPOSITORY/commits?per_page=60" --jq '[.[] | select(.commit.message | startswith("Precios del"))][0].commit.committer.date')
           if [ -n "$ult" ] && [ $(( $(date +%s) - $(date -d "$ult" +%s) )) -lt 18000 ]; then
             echo "Ya hubo una actualización a las $ult (hace menos de 5 horas): esta no hace falta."
             echo "saltar=1" >> "$GITHUB_OUTPUT"

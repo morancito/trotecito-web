@@ -1,10 +1,10 @@
 // Trotecito · precios desde tu compu
-// Lee Nike, adidas y Digital Sport (las tiendas que bloquean al robot de GitHub) desde tu conexión, presentándose
+// Lee Nike, adidas, Digital Sport y Solo Deportes (las tiendas que bloquean al robot de GitHub) desde tu conexión, presentándose
 // honestamente como el robot de Trotecito, y sube los archivos a datos-manuales/ del repo en un solo envío. Al llegar,
 // GitHub los importa solo (workflow "Importar datos manuales"), igual que con el marcador.
 // Si una tienda no responde o bloquea, se saltea: esa sigue con el marcador.
 //
-// Lo corre la tarea programada que crea instalar.ps1. A mano:  node trotecito-precios.mjs [--probar] [nike adidas digitalsport]
+// Lo corre la tarea programada que crea instalar.ps1. A mano:  node trotecito-precios.mjs [--probar] [nike adidas digitalsport solodeportes]
 //   --probar: lee las tiendas y guarda los archivos en esta carpeta, sin subir nada.
 // Necesita Node 18 o más nuevo y la variable TROTECITO_TOKEN (token de GitHub con permiso Contents: lectura y escritura
 // solo sobre morancito/trotecito-web). correr.ps1 la carga desde el archivo cifrado con tu usuario de Windows.
@@ -133,6 +133,37 @@ async function digitalSport(cat) {
   return { tienda: "Digital Sport", plataforma: "lista", fecha: new Date().toISOString(), listado: lista.size, productos };
 }
 
+/* ---------- Solo Deportes (Magento): se relee cada página que ya tenemos cargada ---------- */
+async function soloDeportes(cat) {
+  const urls = [...new Set(cat.modelos.filter(m => !m.borrador).flatMap(m => (m.tiendas || []).filter(t => t.tienda === "Solo Deportes").map(t => t.url)))];
+  const productos = [];
+  for (const url of urls) {
+    try {
+      const h = await pedir(url);
+      const nombre = texto((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]);
+      const precio = num((h.match(/data-price-type="finalPrice"[^>]*data-price-amount="([\d.]+)"/) || h.match(/data-price-amount="([\d.]+)"[^>]*data-price-type="finalPrice"/) || h.match(/product:price:amount"\s+content="([\d.]+)"/) || [])[1]);
+      if (!precio) { log(`  solo deportes · sin precio (¿sin stock?): ${url}`); continue; }
+      const lista = num((h.match(/data-price-type="oldPrice"[^>]*data-price-amount="([\d.]+)"/) || h.match(/data-price-amount="([\d.]+)"[^>]*data-price-type="oldPrice"/) || [])[1]);
+      let talles = [];
+      const i = h.indexOf('"jsonConfig"');
+      if (i > 0) {
+        const t = h.slice(h.indexOf("{", i)); let d = 0, j = 0;
+        for (; j < t.length; j++) { if (t[j] === "{") d++; else if (t[j] === "}" && --d === 0) break; }
+        try {
+          const a = Object.values(JSON.parse(t.slice(0, j + 1)).attributes || {}).find(x => /size|talle/i.test(x.code + " " + x.label));
+          if (a) talles = [...new Set(a.options.filter(o => o.products?.length).map(o => (String(o.label).match(/(\d{2}(?:[.,]5)?)/) || [])[1]?.replace(",", ".")).filter(Boolean))].sort((x, y) => x - y);
+          if (a && !talles.length) { log(`  solo deportes · sin talles con stock: ${url}`); continue; }
+        } catch {}
+      }
+      productos.push({ nombre: nombre || url, url, precio, antes: lista > precio * 1.01 ? lista : null,
+        cuotas: Number((texto(h).match(/(\d+)\s*cuotas\s*sin\s*inter/i) || [])[1]) || 0, nota: /mujer/i.test(nombre + url) ? "Mujer" : /unisex/i.test(nombre + url) ? "Unisex" : "Hombre", talles, sistema: "AR" });   // sin "mujer" en el nombre es de hombre
+    } catch (e) { log(`  solo deportes · ${url}: ${e.message}`); if (!productos.length && /HTTP 40[35]/.test(e.message)) throw e; }
+    await espera(1500);
+  }
+  log(`  solo deportes · ${productos.length} de ${urls.length} páginas con precio`);
+  return { tienda: "Solo Deportes", plataforma: "lista", fecha: new Date().toISOString(), productos };
+}
+
 /* ---------- subir todo en un solo commit (así el importador corre una vez) ---------- */
 async function subir(archivos) {
   const token = process.env.TROTECITO_TOKEN;
@@ -155,7 +186,7 @@ async function subir(archivos) {
 
 /* ---------- principal ---------- */
 const cat = await pedir("https://trotecito.com.ar/data/modelos.json", true);
-const TIENDAS = [["nike", "Nike", () => nike()], ["adidas", "adidas", () => adidas()], ["digitalsport", "Digital Sport", () => digitalSport(cat)]];
+const TIENDAS = [["nike", "Nike", () => nike()], ["adidas", "adidas", () => adidas()], ["digitalsport", "Digital Sport", () => digitalSport(cat)], ["solodeportes", "Solo Deportes", () => soloDeportes(cat)]];
 const archivos = [], resumen = [];
 for (const [clave, nombre, leer] of TIENDAS) {
   if (!quiero(clave)) continue;

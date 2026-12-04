@@ -62,7 +62,7 @@ if ($usar) {
 $accion = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$dest\correr.ps1`""
 $horas = @((New-ScheduledTaskTrigger -Daily -At "08:30"), (New-ScheduledTaskTrigger -Daily -At "12:30"))
 $ajustes = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 40) -MultipleInstances IgnoreNew
-Register-ScheduledTask -TaskName $tarea -Action $accion -Trigger $horas -Settings $ajustes -Description "Lee precios de Nike, adidas y Digital Sport y los sube a Trotecito" -Force | Out-Null
+Register-ScheduledTask -TaskName $tarea -Action $accion -Trigger $horas -Settings $ajustes -Description "Lee precios de Nike, adidas, Digital Sport y Solo Deportes y los sube a Trotecito" -Force | Out-Null
 Write-Host "Tarea programada: OK (todos los días 08:30 y 12:30)"
 
 Write-Host ""

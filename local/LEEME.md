@@ -1,6 +1,6 @@
 # Trotecito · precios desde tu compu (Windows)
 
-Nike, adidas y Digital Sport no dejan entrar al robot de GitHub. Este programa hace lo mismo que el marcador, pero solo:
+Nike, adidas, Digital Sport y Solo Deportes no dejan entrar al robot de GitHub. Este programa hace lo mismo que el marcador, pero solo:
 todos los días a las **08:30 y 12:30** lee esas tres tiendas desde tu conexión y sube los precios a Trotecito.
 Se presenta honestamente como el robot de Trotecito (`TrotecitoBot`). Si alguna tienda lo bloquea igual,
 el registro lo dice y esa tienda sigue con el marcador.

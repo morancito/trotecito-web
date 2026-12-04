@@ -886,3 +886,28 @@ table.cmpt tr.grp th.gn i { display: inline-block; width: 8px; height: 8px; bord
 /* color elegido: aviso de las tiendas sin color identificado */
 .ci-s { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line, #3a4160); }
 .ci-s a { font-weight: 700; white-space: nowrap; }
+
+/* ficha: aviso de versión nueva y "Para comparar" (la gente entra de Google a una ficha y se iba sin ver otra) */
+.nueva-v { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0 4px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 12px;
+  background: var(--soft); color: var(--ink); text-decoration: none; font-size: .9375rem; }
+.nueva-v b { font-weight: 800; }
+.nueva-v i { font-style: normal; font-weight: 800; color: var(--bordo); }
+.nueva-v:hover { border-color: var(--bordo); }
+.sim-sub { margin: -4px 0 12px; color: var(--muted); font-size: .875rem; }
+.sim-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 12px; }
+.sim { display: flex; flex-direction: column; border: 2px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface); color: var(--ink); text-decoration: none; }
+.sim:hover { border-color: var(--bordo); }
+.sim-et { padding: 6px 10px; background: var(--azul); color: #fff; font-size: .6875rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; line-height: 1.2; }
+.sim-img { display: block; aspect-ratio: 4 / 3; background: #fff; border-bottom: 2px solid var(--line); }
+.sim-img img, .sim-img svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sim-b { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px 10px; }
+.sim-b small { font-size: .6875rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.sim-b b { font-family: var(--display); font-stretch: 70%; font-weight: 900; font-size: 1.25rem; text-transform: uppercase; line-height: 1; }
+.sim-p { font-weight: 800; font-size: 1rem; margin-top: 2px; }
+.sim-d { font-size: .75rem; color: var(--muted); line-height: 1.3; }
+.sim-acc { margin-top: 12px; }
+@media (max-width: 37.5em) {
+  .sim-row { display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: max(9.5rem, 44%); overflow-x: auto; scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .sim { scroll-snap-align: start; }
+}

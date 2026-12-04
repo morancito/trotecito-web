@@ -6,7 +6,7 @@ import { perfil, topY, RM } from "./forma.js";
 import { grafico, montarGrafico, variacion } from "./precios.js";
 import { PREGUNTAS, recomendar, rangoKg, opTexto, aplica, DIST_TXT } from "./recomendador.js";
 import { medir, medirVisita } from "./medir.js";
-import { buscarModelo, reemplazos, sugerir } from "./reemplazo.js";
+import { buscarModelo, reemplazos, sugerir, versionDe } from "./reemplazo.js";
 import { Pisada } from "./pisada.js";
 import { bloqueLab, montarOpiniones } from "./opiniones.js";
 
@@ -570,6 +570,7 @@ function ficha(d) {
     <p class="kicker f-marca">${sello(d.m, "grande")}<span>N° ${pad(d.id)}</span></p>
     <h1 class="cond">${esc(nombre(d))}</h1>
     <div class="tags">${terr(d) === "Trail" ? `<span class="tag trail">Trail</span>` : ""}<span class="tag uso ${UCLS[d.uso] || ""}">${esc(d.uso)}</span>${pisada(d) ? `<span class="tag">${pisada(d)}</span>` : ""}${conPlaca(d) ? `<span class="tag">Con placa</span>` : ""}</div>
+    ${avisoNueva(d)}
     ${d.fotos.length ? bloqueColores(d) : ""}
     ${best ? `<div class="buy"><span class="kicker">Mejor precio${d.variantes.length > 1 ? " · en cualquier color" : ""}</span><b class="buy-p">${fmt(best.precio)}</b>
       <span class="buy-s">en ${esc(best.tienda)}${!GEN && (best.nota === "Mujer" || best.nota === "Hombre") ? ` · <b>talles de ${best.nota.toLowerCase()}</b>` : ""}${best.cuotas && !/consultar/i.test(best.cuotas) ? " · " + esc(best.cuotas) : ""}</span>
@@ -584,6 +585,7 @@ function ficha(d) {
     ${todasLasTiendas(d, resto)}
     ${bloqueTalles(d)}
     ${grafico(d.hist) ? `<div class="bloque" id="histBox"><h2 class="cond">Cómo varió el precio</h2>${grafico(d.hist)}</div>` : ""}
+    ${bloqueParecidas(d)}
     ${c ? `<div class="bloque"><h2 class="cond">¿Para quién?</h2><dl class="para">
       <div><dt>Pisada</dt><dd>${pisadaPara(d)}</dd></div><div><dt>Tu peso</dt><dd>${esc(c.peso)}</dd></div>
       <div><dt>Ritmo</dt><dd>${esc(c.ritmo)}</dd></div><div><dt>Distancias</dt><dd>${esc(c.distancia)}</dd></div>
@@ -597,6 +599,21 @@ function ficha(d) {
       ${d.fuente ? `<span class="review">Reviews: ${[d.fuente, d.fuente2].filter(Boolean).map(f => `<a href="${esc(f[1])}" target="_blank" rel="noopener">${esc(f[0])} ↗</a>`).join(" · ")}</span>` : ""}</div>
   </div></div>`;
 }
+/* la gente llega de Google a una ficha y se va sin ver otra: le mostramos con qué compararla */
+function avisoNueva(d) {
+  const v = versionDe(d), n = v != null && DATA.filter(x => x.min && x.m === d.m && x.mod === d.mod && versionDe(x) > v).sort((a, b) => versionDe(b) - versionDe(a))[0];
+  return n ? `<a class="nueva-v" href="${zurl(n)}" data-alt="nueva"><span>Ya salió la <b>${esc(nombre(n))}</b>${n.tiendas[0] ? `, desde ${fmt(n.tiendas[0].precio)}` : ""}</span><i aria-hidden="true">→</i></a>` : "";
+}
+function bloqueParecidas(d) {
+  const alts = reemplazos(DATA, { d, tipo: "exacto" }).filter(o => o.k !== "actual" && o.k !== "nueva").slice(0, 4);
+  if (!alts.length) return "";
+  return `<div class="bloque"><h2 class="cond">Para comparar</h2><p class="sim-sub">Zapas parecidas, por si querés ver otra opción antes de comprar.</p>
+    <div class="sim-row">${alts.map(o => { const x = o.d, t = x.tiendas[0];
+      return `<a class="sim" href="${zurl(x)}" data-alt="${o.k}"><span class="sim-et">${esc(o.t)}</span><span class="sim-img">${imgDe(x)}</span>
+        <span class="sim-b"><small>${esc(x.m)}</small><b class="cond">${esc(nombre(x))}</b>${t ? `<span class="sim-p">${fmt(t.precio)}</span>` : ""}${o.dif[0] ? `<span class="sim-d">${esc(o.dif[0])}</span>` : ""}</span></a>`; }).join("")}</div>
+    <div class="sim-acc"><a class="btn" href="#reemplazo/${d.slug}" data-alt="todas">Ver la comparación completa</a></div></div>`;
+}
+document.addEventListener("click", e => { const a = e.target.closest("[data-alt]"); if (a && a.closest("#detalle, .det-grid")) medir("atajo", { t: "Ficha: " + a.dataset.alt }); });
 const USO_FRASE = { "Iniciación": "empezar a correr", "Rodaje diario": "entrenar todos los días", "Rodaje largo": "fondos largos", "Ritmo": "series y ritmos", "Competencia": "competir" };
 const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 const HORMA_TXT = { ancha: "Ancha: buena para pie ancho", normal: "Normal", angosta: "Angosta: ajustada a los costados", punta: "Normal, con la punta angosta" };

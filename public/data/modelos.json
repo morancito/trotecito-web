@@ -21,13 +21,6 @@
      "sinStock": true
     },
     {
-     "tienda": "Vorax Running",
-     "precio": 285700,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://voraxrunning.com.ar/productos/adidas-adizero-evo-sl-solar-yellow-plum/",
-     "fecha": "04/12/2026"
-    },
-    {
      "tienda": "Dexter",
      "precio": 279999,
      "cuotas": "2 cuotas sin interés",
@@ -176,6 +169,57 @@
       "38.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-adizero-evo-sl/KI1492.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-adizero-evo-sl/LB2672.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Vorax Running",
+     "precio": 285700,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://voraxrunning.com.ar/productos/adidas-adizero-evo-sl-solar-yellow-plum/",
+     "fecha": "04/12/2026"
     }
    ],
    "colores": [
@@ -1751,6 +1795,53 @@
       "35.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 249999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-adizero-sl-2/JQ0354.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 249999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-adizero-sl2/JI2994.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -1795,17 +1886,6 @@
    "pl": "Varillas de fibra de vidrio",
    "tiendas": [
     {
-     "tienda": "Open Sports",
-     "precio": 299999,
-     "cuotas": "12 cuotas sin interés",
-     "url": "https://www.opensports.com.ar/zapatillas-adidas-adizero-boston-13-kk1046.html",
-     "fecha": "04/12/2026",
-     "talles": [
-      "34.5"
-     ],
-     "sistema": "AR"
-    },
-    {
      "tienda": "Dexter",
      "precio": 209999,
      "cuotas": "2 cuotas sin interés",
@@ -1825,6 +1905,17 @@
      "cuotas": "6 cuotas sin interés",
      "url": "https://voraxrunning.com.ar/productos/adidas-adizero-boston-13/",
      "fecha": "04/12/2026"
+    },
+    {
+     "tienda": "Open Sports",
+     "precio": 299999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.opensports.com.ar/zapatillas-adidas-adizero-boston-13-kk1046.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "Dexter",
@@ -1912,6 +2003,55 @@
       "39",
       "44",
       "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 299999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatillas-adizero-boston-13/KH8859.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46",
+      "47"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 299999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-adizero-boston-13/JS4958.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5"
      ],
      "sistema": "AR"
     }
@@ -2007,29 +2147,6 @@
      "sistema": "AR"
     },
     {
-     "tienda": "Sporting",
-     "precio": 273999,
-     "cuotas": "12 cuotas sin interés",
-     "url": "https://www.sporting.com.ar/zapatillas-adidas-supernova-rise-3-de-hombre-6jq8502-000/p",
-     "fecha": "04/12/2026",
-     "nota": "Hombre",
-     "talles": [
-      "39",
-      "41.5",
-      "42",
-      "43",
-      "45.5"
-     ],
-     "sistema": "AR"
-    },
-    {
-     "tienda": "Vorax Running",
-     "precio": 286200,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://voraxrunning.com.ar/productos/adidas-supernova-rise-3-1cb37/",
-     "fecha": "04/12/2026"
-    },
-    {
      "tienda": "Dexter",
      "precio": 249999,
      "cuotas": "2 cuotas sin interés",
@@ -2054,6 +2171,22 @@
      ],
      "sistema": "AR",
      "antes": 279999
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 273999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-adidas-supernova-rise-3-de-hombre-6jq8502-000/p",
+     "fecha": "04/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39",
+      "41.5",
+      "42",
+      "43",
+      "45.5"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "NewSport",
@@ -2113,6 +2246,59 @@
       "45.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-supernova-rise-3/KK1925.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-supernova-rise-3/KK1203.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Vorax Running",
+     "precio": 286200,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://voraxrunning.com.ar/productos/adidas-supernova-rise-3-1cb37/",
+     "fecha": "04/12/2026"
     }
    ],
    "colores": [],
@@ -2258,6 +2444,52 @@
       "37.5",
       "38",
       "39"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 549999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatillas-adizero-adios-pro-5/KJ7039.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 549999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-adizero-adios-pro-5/KI8293.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41"
      ],
      "sistema": "AR"
     }
@@ -2501,6 +2733,52 @@
       "38.5",
       "39",
       "39.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 139999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://www.adidas.com.ar/zapatilla-duramo-sl-2-running/IH8218.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 139999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-duramo-sl-2/IH8225.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5"
      ],
      "sistema": "AR"
     }
@@ -8111,6 +8389,52 @@
       "40"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatilla-de-running-adistar-5/IH7175.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-de-running-adistar-5/KK4215.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -8274,14 +8598,14 @@
      "sinStock": true
     },
     {
-     "tienda": "NewSport",
-     "precio": 299999,
-     "cuotas": "9 cuotas sin interés",
-     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-ultraboost-5-mujer-jq2914/p",
-     "fecha": "04/12/2026",
+     "tienda": "Solo Deportes",
+     "precio": 149999,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-ultraboost-5-mujer-rosa-43691476.html",
+     "fecha": "02/12/2026",
      "nota": "Mujer",
      "talles": [
-      "38"
+      "34.5"
      ],
      "sistema": "AR"
     },
@@ -8300,14 +8624,14 @@
      "sistema": "AR"
     },
     {
-     "tienda": "Solo Deportes",
-     "precio": 149999,
-     "cuotas": "3 cuotas sin interés",
-     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-ultraboost-5-mujer-rosa-43691476.html",
-     "fecha": "02/12/2026",
+     "tienda": "NewSport",
+     "precio": 299999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-ultraboost-5-mujer-jq2914/p",
+     "fecha": "04/12/2026",
      "nota": "Mujer",
      "talles": [
-      "34.5"
+      "38"
      ],
      "sistema": "AR"
     },
@@ -8320,6 +8644,33 @@
      "talles": [
       "34.5",
       "35.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 299999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Hombre",
+     "url": "https://www.adidas.com.ar/zapatillas-ultraboost-5/JQ6653.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "43",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "adidas.com.ar",
+     "precio": 299999,
+     "cuotas": "Consultar en la tienda",
+     "nota": "Mujer",
+     "url": "https://www.adidas.com.ar/zapatillas-ultraboost-5/KI8561.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38.5",
+      "39"
      ],
      "sistema": "AR"
     }

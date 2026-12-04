@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-27T02:27:50.708Z",
+ "fecha": "2026-12-04T17:47:16.778Z",
  "tiendas": {
   "Saucony": {
    "tipo": "tiendanube",
@@ -11,112 +11,112 @@
   "Dexter": {
    "tipo": "sfcc",
    "pista": "api.wcx.cloud | cdn.loadbee.com | maps.googleapis.com | www.google.com | cdn.cquotient.com",
-   "buscados": 7,
-   "encontrados": 7,
+   "buscados": 4,
+   "encontrados": 0,
    "errores": []
   },
   "Sporting": {
    "tipo": "vtex",
-   "pista": "vtex.render-server@8.182.0 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | sporting.vtexassets.com",
-   "buscados": 7,
+   "pista": "vtex.render-server@8.182.1 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | sporting.vtexassets.com",
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Moov": {
    "tipo": "sfcc",
    "pista": "api.wcx.cloud | cdn.loadbee.com | maps.googleapis.com | www.google.com | cdn.cquotient.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Gostore": {
    "tipo": "magento",
    "pista": "gostore.com.ar | static.cloudflareinsights.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "TodoTrail": {
    "tipo": "tiendanube",
    "pista": "nsk-cdn-static.tiendanube.com | www.googletagmanager.com | static.cloudflareinsights.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Naka Outdoors": {
    "tipo": "nubix",
    "pista": "www.googletagmanager.com | accounts.google.com | cdn.jsdelivr.net | r2.nubixstore.ar",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Stock Center": {
    "tipo": "sfcc",
    "pista": "api.wcx.cloud | cdn.loadbee.com | maps.googleapis.com | www.google.com | cdn.cquotient.com",
-   "buscados": 7,
-   "encontrados": 7,
+   "buscados": 4,
+   "encontrados": 0,
    "errores": []
   },
   "Tienda Fuencarral": {
    "tipo": "vtex",
-   "pista": "vtex.render-server@8.182.0 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | fuencarral.vtexassets.com",
-   "buscados": 7,
+   "pista": "vtex.render-server@8.182.1 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | fuencarral.vtexassets.com",
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "NewSport": {
    "tipo": "vtex",
-   "pista": "vtex.render-server@8.182.0 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | newsport.vtexassets.com",
-   "buscados": 7,
+   "pista": "vtex.render-server@8.182.2 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | newsport.vtexassets.com",
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Vorax Running": {
    "tipo": "tiendanube",
    "pista": "static.cloudflareinsights.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Solo Deportes": {
    "tipo": "magento",
    "pista": "Powered by Slider Revolution 6.5.3.3 - responsive, Mobile-Friendly Slider Plugin with comfortable drag and drop interface. | www-cdn3.solodeportes.com.ar",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Universo Aventura": {
    "tipo": "tiendanube",
    "pista": "www.googletagmanager.com | static.cloudflareinsights.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Sumitate": {
    "tipo": "nubix",
    "pista": "accounts.google.com | cdn.jsdelivr.net | r2.nubixstore.ar",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Mega Sports": {
    "tipo": "vtex",
    "pista": "io.vtex.com.br | megasports.vteximg.com.br | vtex.vtexassets.com | activity-flow.vtex.com | cdn.jsdelivr.net | cdn.embluemail.com",
-   "buscados": 7,
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
   "Open Sports": {
    "tipo": "magento",
    "pista": "www.opensports.com.ar",
-   "buscados": 7,
-   "encontrados": 1,
+   "buscados": 4,
+   "encontrados": 0,
    "errores": []
   },
   "Sportline": {
    "tipo": "vtex",
-   "pista": "vtex.render-server@8.182.0 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | sportline.vtexassets.com",
-   "buscados": 7,
+   "pista": "vtex.render-server@8.182.1 | capi-automation.s3.us-east-2.amazonaws.com | www.google.com | io.vtex.com.br | sportline.vtexassets.com",
+   "buscados": 4,
    "encontrados": 0,
    "errores": []
   },
@@ -157,7 +157,7 @@
   },
   "Asics": {
    "tipo": "vtex",
-   "pista": "vtex.render-server@8.182.0 | capi-automation.s3.us-east-2.amazonaws.com | io.vtex.com.br | asicsar.vtexassets.com",
+   "pista": "vtex.render-server@8.182.1 | capi-automation.s3.us-east-2.amazonaws.com | io.vtex.com.br | asicsar.vtexassets.com",
    "buscados": 0,
    "encontrados": 0,
    "errores": []
@@ -12414,7 +12414,6 @@
     "39",
     "39.5",
     "40",
-    "43",
     "44",
     "44.5",
     "45",
@@ -12430,12 +12429,13 @@
    "nombre": "ULTRA FLOW 2 GORE-TEX",
    "url": "https://salomonstore.com.ar/products/ultra-flow-2-gtx-w",
    "nota": "Mujer",
-   "precio": 167999,
-   "antes": 239999,
+   "precio": 239999,
+   "antes": null,
    "cuotas": 0,
    "talles": [
     "35",
-    "35.5"
+    "35.5",
+    "40.5"
    ],
    "sistema": "AR"
   },
@@ -12444,16 +12444,22 @@
    "modelo": "Salomon Ultra Flow 2 GTX",
    "tienda": "Salomon Argentina",
    "nombre": "ULTRA FLOW 2 GORE-TEX",
-   "url": "https://salomonstore.com.ar/products/ultra-flow-2-gore-tex",
+   "url": "https://salomonstore.com.ar/products/ultra-flow-2-gore-tex-copia",
    "nota": "",
    "precio": 239999,
    "antes": null,
    "cuotas": 0,
    "talles": [
-    "35",
-    "35.5",
-    "36",
-    "40.5"
+    "39",
+    "39.5",
+    "40",
+    "42.5",
+    "43",
+    "44",
+    "44.5",
+    "45",
+    "46",
+    "47"
    ],
    "sistema": "AR"
   }

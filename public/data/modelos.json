@@ -21,6 +21,43 @@
      "sinStock": true
     },
     {
+     "tienda": "Digital Sport",
+     "precio": 258999,
+     "antes": 330000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-evo-sl-zip-up-adidas-721390/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 258999,
+     "antes": 330000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-evo-sl-zip-up-adidas-721393/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "39",
+      "39.5"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Dexter",
      "precio": 279999,
      "cuotas": "2 cuotas sin interés",
@@ -456,6 +493,28 @@
       "10"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 309999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-air-zoom-pegasus-42-nike-719403/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "44.5",
+      "45"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -517,6 +576,21 @@
       "8"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 198999,
+     "antes": 360000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-w-pegasus-plus-nike-686681/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5",
+      "41.5",
+      "42.5"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "Nike",
@@ -659,6 +733,33 @@
       "9"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 228999,
+     "antes": 330000,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-vomero-18-nike-696796/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37",
+      "37.5",
+      "39"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 228999,
+     "antes": 330000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-w-nike-vomero-18-nike-719466/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "Vorax Running",
@@ -990,6 +1091,20 @@
       "7.5"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 379999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-vomero-plus-nike-719416/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39",
+      "39.5",
+      "42.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -1212,6 +1327,26 @@
       "43.5",
       "44",
       "44.5",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 299999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-structure-26-nike-697001/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
       "45"
      ],
      "sistema": "AR"
@@ -2053,6 +2188,43 @@
       "41.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 299999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-boston-13-adidas-722207/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 299999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-boston-13-adidas-699134/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "36",
+      "36.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -2142,6 +2314,41 @@
      "nota": "Hombre",
      "talles": [
       "41"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 218999,
+     "antes": 280000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-supernova-rise-3-m-adidas-722047/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 218999,
+     "antes": 280000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-supernova-rise-3-adidas-722052/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "36.5",
+      "39",
+      "39.5",
+      "40"
      ],
      "sistema": "AR"
     },
@@ -2491,6 +2698,20 @@
       "41"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 549999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-adios-pro-5-adidas-721517/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41",
+      "42",
+      "44"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -2552,6 +2773,19 @@
      "nota": "Hombre",
      "talles": [
       "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 118999,
+     "antes": 140000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-duramo-sl-2-adidas-674466/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41.5"
      ],
      "sistema": "AR"
     },
@@ -3194,35 +3428,16 @@
    "pl": "Sin placa",
    "tiendas": [
     {
-     "tienda": "Solo Deportes",
-     "precio": 279900,
+     "tienda": "Digital Sport",
+     "precio": 198999,
+     "antes": 279893,
      "cuotas": "6 cuotas sin interés",
-     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-asics-gt-2000-14-celeste.html",
-     "fecha": "02/12/2026",
      "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-gt-2000-14-asics-704629/",
+     "fecha": "04/12/2026",
      "talles": [
       "40",
-      "40.5",
-      "41",
-      "42",
-      "42.5",
-      "43",
-      "44",
-      "45"
-     ],
-     "sistema": "AR"
-    },
-    {
-     "tienda": "Solo Deportes",
-     "precio": 279900,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-asics-gt-2000-14-mujer-verde.html",
-     "fecha": "02/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "36",
-      "37",
-      "38.5"
+      "41"
      ],
      "sistema": "AR"
     },
@@ -3291,6 +3506,53 @@
      ],
      "sistema": "AR",
      "antes": 279999
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 279899,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-gt-2000-14-asics-704631/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37",
+      "40",
+      "40.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 279900,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-asics-gt-2000-14-celeste.html",
+     "fecha": "02/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "40",
+      "40.5",
+      "41",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 279900,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-asics-gt-2000-14-mujer-verde.html",
+     "fecha": "02/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "36",
+      "37",
+      "38.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -3340,6 +3602,21 @@
    "pl": "Sin placa",
    "tiendas": [
     {
+     "tienda": "Digital Sport",
+     "precio": 218999,
+     "antes": 299900,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-gel-cumulus-27-asics-704641/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "40.5",
+      "41"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Dexter",
      "precio": 219999,
      "cuotas": "2 cuotas sin interés",
@@ -3352,6 +3629,50 @@
      ],
      "sistema": "AR",
      "sinStock": true
+    },
+    {
+     "tienda": "Dexter",
+     "precio": 269999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-asics-gel-cumulus-27-mujer/AS1012B772701.html",
+     "fecha": "04/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37",
+      "38",
+      "38.5",
+      "40.5",
+      "41"
+     ],
+     "sistema": "AR",
+     "antes": 299999
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 269999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-gel-cumulus-27-hombre/AS1011C186500.html",
+     "fecha": "04/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "41",
+      "44"
+     ],
+     "sistema": "AR",
+     "antes": 299999
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 269999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-gel-cumulus-27-mujer/AS1012B772701.html",
+     "fecha": "04/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "41"
+     ],
+     "sistema": "AR",
+     "antes": 299999
     },
     {
      "tienda": "Solo Deportes",
@@ -3430,50 +3751,6 @@
       "41"
      ],
      "sistema": "AR"
-    },
-    {
-     "tienda": "Dexter",
-     "precio": 269999,
-     "cuotas": "2 cuotas sin interés",
-     "url": "https://www.dexter.com.ar/zapatillas-running-asics-gel-cumulus-27-mujer/AS1012B772701.html",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "37",
-      "38",
-      "38.5",
-      "40.5",
-      "41"
-     ],
-     "sistema": "AR",
-     "antes": 299999
-    },
-    {
-     "tienda": "Stock Center",
-     "precio": 269999,
-     "cuotas": "2 cuotas sin interés",
-     "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-gel-cumulus-27-hombre/AS1011C186500.html",
-     "fecha": "04/12/2026",
-     "nota": "Hombre",
-     "talles": [
-      "41",
-      "44"
-     ],
-     "sistema": "AR",
-     "antes": 299999
-    },
-    {
-     "tienda": "Stock Center",
-     "precio": 269999,
-     "cuotas": "2 cuotas sin interés",
-     "url": "https://www.stockcenter.com.ar/zapatillas-running-asics-gel-cumulus-27-mujer/AS1012B772701.html",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "41"
-     ],
-     "sistema": "AR",
-     "antes": 299999
     }
    ],
    "colores": [],
@@ -4562,37 +4839,27 @@
    "pl": "Carbono",
    "tiendas": [
     {
-     "tienda": "Dexter",
-     "precio": 229999,
-     "cuotas": "2 cuotas sin interés",
-     "url": "https://www.dexter.com.ar/zapatillas-running-puma-deviate-nitro-4-mujer/PU312124-04.html",
-     "fecha": "04/12/2026",
+     "tienda": "Digital Sport",
+     "precio": 134999,
+     "antes": 270000,
+     "cuotas": "6 cuotas sin interés",
      "nota": "Mujer",
-     "antes": 289999,
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-deviate-nitro-4-wns-puma-708823/",
+     "fecha": "04/12/2026",
      "talles": [
-      "34.5",
-      "35",
-      "37",
-      "37.5",
-      "38"
+      "35"
      ],
      "sistema": "AR"
     },
     {
-     "tienda": "NewSport",
-     "precio": 246499,
-     "cuotas": "9 cuotas sin interés",
-     "url": "https://www.newsport.com.ar/zapatillas-puma-running-deviate-nitro-4-mujer-31212409/p",
+     "tienda": "Puma Argentina",
+     "precio": 188999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://ar.puma.com/pd/zapatillas-de-running-deviate-nitrotm-4-para-mujer/312124.html",
      "fecha": "04/12/2026",
-     "antes": 290000,
      "nota": "Mujer",
      "talles": [
-      "35",
-      "36",
-      "36.5",
-      "37",
-      "37.5",
-      "38"
+      "35.5"
      ],
      "sistema": "AR"
     },
@@ -4628,6 +4895,41 @@
      "sistema": "AR"
     },
     {
+     "tienda": "Dexter",
+     "precio": 229999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-puma-deviate-nitro-4-mujer/PU312124-04.html",
+     "fecha": "04/12/2026",
+     "nota": "Mujer",
+     "antes": 289999,
+     "talles": [
+      "34.5",
+      "35",
+      "37",
+      "37.5",
+      "38"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 246499,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-puma-running-deviate-nitro-4-mujer-31212409/p",
+     "fecha": "04/12/2026",
+     "antes": 290000,
+     "nota": "Mujer",
+     "talles": [
+      "35",
+      "36",
+      "36.5",
+      "37",
+      "37.5",
+      "38"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Sporting",
      "precio": 246499,
      "cuotas": "12 cuotas sin interés",
@@ -4642,14 +4944,16 @@
      "antes": 289999
     },
     {
-     "tienda": "Puma Argentina",
-     "precio": 188999,
-     "cuotas": "Consultar en la tienda",
-     "url": "https://ar.puma.com/pd/zapatillas-de-running-deviate-nitrotm-4-para-mujer/312124.html",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
+     "tienda": "Solo Deportes",
+     "precio": 269999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-puma-deviate-nitro-4-celeste.html",
+     "fecha": "02/12/2026",
+     "nota": "Hombre",
      "talles": [
-      "35.5"
+      "42",
+      "43",
+      "43.5"
      ],
      "sistema": "AR"
     },
@@ -4710,20 +5014,6 @@
       "43",
       "43.5",
       "45"
-     ],
-     "sistema": "AR"
-    },
-    {
-     "tienda": "Solo Deportes",
-     "precio": 269999,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-puma-deviate-nitro-4-celeste.html",
-     "fecha": "02/12/2026",
-     "nota": "Hombre",
-     "talles": [
-      "42",
-      "43",
-      "43.5"
      ],
      "sistema": "AR"
     },
@@ -5170,6 +5460,35 @@
       "38"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 339999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudmonster-3-on-running-741309/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41.5",
+      "42",
+      "43",
+      "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 339999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudmonster-3-on-running-741311/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37",
+      "37.5",
+      "38"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -5329,6 +5648,19 @@
       "42",
       "42.5",
       "43"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 269999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudsurfer-next-on-running-709440/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "43",
+      "43.5"
      ],
      "sistema": "AR"
     }
@@ -5685,6 +6017,21 @@
       "38.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 309999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudflyer-5-on-running-686160/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41.5",
+      "42",
+      "43",
+      "43.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -5789,6 +6136,39 @@
       "37",
       "38",
       "38.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 409999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudboom-max-on-running-741199/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 409999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudboom-max-on-running-686125/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "36.5",
+      "37",
+      "37.5",
+      "38",
+      "39"
      ],
      "sistema": "AR"
     }
@@ -7089,6 +7469,20 @@
    "slug": "asics-gel-excite-11",
    "tiendas": [
     {
+     "tienda": "Digital Sport",
+     "precio": 148999,
+     "antes": 209895,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-gel-excite-11-asics-704648/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41",
+      "42.5"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Stock Center",
      "precio": 149999,
      "cuotas": "2 cuotas sin interés",
@@ -7101,6 +7495,33 @@
      ],
      "sistema": "AR",
      "sinStock": true
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 167920,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-asics-gel-excite-11-mujer/",
+     "fecha": "04/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "40.5",
+      "41"
+     ],
+     "sistema": "AR",
+     "antes": 209900
+    },
+    {
+     "tienda": "Dexter",
+     "precio": 179999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-asics-gel-excite-11-mujer/AS1012B861700.html",
+     "fecha": "04/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "38.5"
+     ],
+     "sistema": "AR",
+     "antes": 209999
     },
     {
      "tienda": "Solo Deportes",
@@ -7133,20 +7554,6 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 167920,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://www.universoaventura.com.ar/productos/zapatillas-asics-gel-excite-11-mujer/",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "40.5",
-      "41"
-     ],
-     "sistema": "AR",
-     "antes": 209900
-    },
-    {
-     "tienda": "Universo Aventura",
      "precio": 209900,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-asics-gel-excite-11-hombre/",
@@ -7161,19 +7568,6 @@
       "45"
      ],
      "sistema": "AR"
-    },
-    {
-     "tienda": "Dexter",
-     "precio": 179999,
-     "cuotas": "2 cuotas sin interés",
-     "url": "https://www.dexter.com.ar/zapatillas-running-asics-gel-excite-11-mujer/AS1012B861700.html",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "38.5"
-     ],
-     "sistema": "AR",
-     "antes": 209999
     }
    ],
    "colores": [],
@@ -7562,6 +7956,22 @@
      "sistema": "AR"
     },
     {
+     "tienda": "Digital Sport",
+     "precio": 188999,
+     "antes": 280000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-w-air-zoom-pegasus-41-nike-696717/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37",
+      "37.5",
+      "39",
+      "40.5"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Dexter",
      "precio": 189999,
      "cuotas": "2 cuotas sin interés",
@@ -7659,6 +8069,24 @@
       "35.5",
       "36",
       "41"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 279999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-air-zoom-pegasus-41-nike-707077/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
      ],
      "sistema": "AR"
     },
@@ -7762,6 +8190,19 @@
       "43",
       "44",
       "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 138999,
+     "antes": 190000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-quest-6-nike-696696/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39.5"
      ],
      "sistema": "AR"
     },
@@ -7902,6 +8343,19 @@
       "11"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 179999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-quest-6-nike-696874/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39",
+      "39.5",
+      "43"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "Nike",
@@ -8208,6 +8662,41 @@
       "12"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 139999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-revolution-8-nike-719408/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 139999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-w-nike-revolution-8-nike-719452/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5",
+      "36.5",
+      "37",
+      "37.5",
+      "38.5",
+      "39",
+      "40.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -8445,6 +8934,20 @@
       "39.5",
       "40",
       "41"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 279999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adistar-5-adidas-721302/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39.5",
+      "41.5",
+      "44"
      ],
      "sistema": "AR"
     }
@@ -9007,6 +9510,19 @@
    "slug": "puma-velocity-nitro-5",
    "tiendas": [
     {
+     "tienda": "Digital Sport",
+     "precio": 108999,
+     "antes": 220000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-velocity-nitro-5-wns-puma-729451/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "34.5"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Dexter",
      "precio": 219999,
      "cuotas": "2 cuotas sin interés",
@@ -9197,6 +9713,24 @@
       "38",
       "38.5",
       "40.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 219999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-velocity-nitro-5-puma-729302/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "45"
      ],
      "sistema": "AR"
     }
@@ -10103,6 +10637,30 @@
    "pl": "Sin placa",
    "tiendas": [
     {
+     "tienda": "Digital Sport",
+     "precio": 128999,
+     "antes": 261000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-clifton-10-hoka-755539/",
+     "fecha": "04/12/2026"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 276499,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-clifton-10-hoka-761471/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40.5",
+      "41",
+      "43.5",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Gostore",
      "precio": 276500,
      "cuotas": "6 cuotas sin interés",
@@ -10115,19 +10673,17 @@
      "sistema": "AR"
     },
     {
-     "tienda": "Vorax Running",
-     "precio": 302700,
+     "tienda": "Naka Outdoors",
+     "precio": 276500,
      "cuotas": "6 cuotas sin interés",
-     "url": "https://voraxrunning.com.ar/productos/hoka-one-one-clifton-10-10bys/",
-     "fecha": "04/12/2026"
-    },
-    {
-     "tienda": "Vorax Running",
-     "precio": 302700,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://voraxrunning.com.ar/productos/hoka-one-one-clifton-10-m0jxr/",
+     "url": "https://www.nakaoutdoors.com.ar/12382-hoka-clifton-10-zapatillas-running-mujer",
      "fecha": "04/12/2026",
-     "nota": "Hombre"
+     "nota": "Mujer",
+     "talles": [
+      "39.5",
+      "40"
+     ],
+     "sistema": "AR"
     },
     {
      "tienda": "Sporting",
@@ -10154,6 +10710,21 @@
       "39.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Vorax Running",
+     "precio": 302700,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://voraxrunning.com.ar/productos/hoka-one-one-clifton-10-10bys/",
+     "fecha": "04/12/2026"
+    },
+    {
+     "tienda": "Vorax Running",
+     "precio": 302700,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://voraxrunning.com.ar/productos/hoka-one-one-clifton-10-m0jxr/",
+     "fecha": "04/12/2026",
+     "nota": "Hombre"
     },
     {
      "tienda": "Open Sports",
@@ -10193,19 +10764,6 @@
       "7"
      ],
      "sistema": "US"
-    },
-    {
-     "tienda": "Naka Outdoors",
-     "precio": 276500,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://www.nakaoutdoors.com.ar/12382-hoka-clifton-10-zapatillas-running-mujer",
-     "fecha": "04/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "39.5",
-      "40"
-     ],
-     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -10255,16 +10813,17 @@
    "pl": "Sin placa",
    "tiendas": [
     {
-     "tienda": "Open Sports",
-     "precio": 369999,
-     "cuotas": "12 cuotas sin interés",
-     "url": "https://www.opensports.com.ar/zapatillas-hoka-bondi-9-1162012-cyg.html",
-     "fecha": "04/12/2026",
+     "tienda": "Gostore",
+     "precio": 309500,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://gostore.com.ar/w-bondi-91162012-bjm-hot000018801.html",
+     "fecha": "20/11/2026",
+     "nota": "Mujer",
      "talles": [
-      "35",
-      "35.5"
+      "35"
      ],
-     "sistema": "AR"
+     "sistema": "AR",
+     "sinStock": true
     },
     {
      "tienda": "Vorax Running",
@@ -10282,19 +10841,6 @@
      "nota": "Hombre"
     },
     {
-     "tienda": "Gostore",
-     "precio": 309500,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://gostore.com.ar/w-bondi-91162012-bjm-hot000018801.html",
-     "fecha": "20/11/2026",
-     "nota": "Mujer",
-     "talles": [
-      "35"
-     ],
-     "sistema": "AR",
-     "sinStock": true
-    },
-    {
      "tienda": "Sporting",
      "precio": 321999,
      "cuotas": "12 cuotas sin interés",
@@ -10304,6 +10850,37 @@
      "talles": [
       "36",
       "41"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 321999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-bondi-9-hoka-761580/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "37",
+      "37.5",
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Open Sports",
+     "precio": 369999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.opensports.com.ar/zapatillas-hoka-bondi-9-1162012-cyg.html",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35",
+      "35.5"
      ],
      "sistema": "AR"
     }
@@ -13167,6 +13744,23 @@
       "7.5"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 199999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-air-winflo-11-nike-631283/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "39",
+      "39.5",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+     ],
+     "sistema": "AR"
     }
    ],
    "id": 103,
@@ -13437,6 +14031,36 @@
    "ver": "",
    "tiendas": [
     {
+     "tienda": "Digital Sport",
+     "precio": 248999,
+     "antes": 350000,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-structure-plus-nike-707278/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44.5",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 248999,
+     "antes": 350000,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Mujer",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-wmns-nike-structure-plus-nike-719460/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "35.5"
+     ],
+     "sistema": "AR"
+    },
+    {
      "tienda": "Nike",
      "precio": 339999,
      "cuotas": "9 cuotas sin interés",
@@ -13586,6 +14210,20 @@
       "11"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Digital Sport",
+     "precio": 469999,
+     "cuotas": "6 cuotas sin interés",
+     "nota": "Hombre",
+     "url": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-nike-vomero-premium-nike-719415/",
+     "fecha": "04/12/2026",
+     "talles": [
+      "41",
+      "42.5",
+      "43.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "id": 107,

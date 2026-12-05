@@ -14526,12 +14526,13 @@
    "nombre": "Saucony Endorphin Azura ",
    "nota": "Hombre",
    "color": null,
-   "foto": "saucony-endorphin-azura/2.webp",
+   "foto": "saucony-endorphin-azura/4.webp",
    "precio": 234900,
    "antes": null,
    "talles": [
     "9",
     "9.5",
+    "10",
     "10.5",
     "12.5"
    ],
@@ -14543,14 +14544,33 @@
    "nombre": "Saucony Endorphin Azura ",
    "nota": "Mujer",
    "color": null,
-   "foto": "saucony-endorphin-azura/3.webp",
+   "foto": "saucony-endorphin-azura/2.webp",
    "precio": 234900,
    "antes": null,
    "talles": [
-    "37",
-    "37.5"
+    "37"
    ],
    "sistema": "AR"
+  },
+  {
+   "tienda": "Saucony Argentina",
+   "url": "https://saucony.com.ar/productos/zapatilla-mujer-endorphin-azura-torte/",
+   "nombre": "ZAPATILLA MUJER ENDORPHIN AZURA TORTE",
+   "nota": "Mujer",
+   "color": null,
+   "foto": "saucony-endorphin-azura/5.webp",
+   "precio": 234900,
+   "antes": null,
+   "talles": [
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "sistema": "US"
   },
   {
    "tienda": "Universo Aventura",
@@ -14558,7 +14578,7 @@
    "nombre": "Saucony Endorphin Azura ",
    "nota": "Hombre",
    "color": "White/Multi",
-   "foto": "saucony-endorphin-azura/5.webp",
+   "foto": "saucony-endorphin-azura/6.webp",
    "precio": 234900,
    "antes": null,
    "talles": [
@@ -14575,14 +14595,76 @@
    "nombre": "Saucony Endorphin Azura ",
    "nota": "Hombre",
    "color": null,
-   "foto": "saucony-endorphin-azura/4.jpg",
+   "foto": "saucony-endorphin-azura/3.jpg",
    "precio": 234900,
    "antes": null,
    "talles": [
-    "43",
     "43.5"
    ],
    "sistema": "AR"
+  },
+  {
+   "tienda": "Saucony Argentina",
+   "url": "https://saucony.com.ar/productos/zapatilla-hombre-endorphin-azura-black-quartz/",
+   "nombre": "ZAPATILLA HOMBRE ENDORPHIN AZURA BLACK/QUARTZ",
+   "nota": "Hombre",
+   "color": null,
+   "foto": "saucony-endorphin-azura/7.webp",
+   "precio": 234900,
+   "antes": null,
+   "talles": [
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "12.5",
+    "13"
+   ],
+   "sistema": "US"
+  },
+  {
+   "tienda": "Saucony Argentina",
+   "url": "https://saucony.com.ar/productos/zapatilla-hombre-endorphin-azura-fuego/",
+   "nombre": "ZAPATILLA HOMBRE ENDORPHIN AZURA FUEGO",
+   "nota": "Hombre",
+   "color": null,
+   "foto": "saucony-endorphin-azura/8.webp",
+   "precio": 234900,
+   "antes": null,
+   "talles": [
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5"
+   ],
+   "sistema": "US"
+  },
+  {
+   "tienda": "Saucony Argentina",
+   "url": "https://saucony.com.ar/productos/zapatilla-mujer-endorphin-azura-ivory-tart/",
+   "nombre": "ZAPATILLA MUJER ENDORPHIN AZURA IVORY/TART",
+   "nota": "Mujer",
+   "color": null,
+   "foto": "saucony-endorphin-azura/9.webp",
+   "precio": 234900,
+   "antes": null,
+   "talles": [
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "sistema": "US"
   }
  ],
  "saucony-endorphin-elite-3": [
@@ -15802,39 +15884,11 @@
  "salomon-pulsar": [
   {
    "tienda": "Salomon Argentina",
-   "url": "https://salomonstore.com.ar/products/pulsar-ls-tee-w",
-   "nombre": "PULSAR LS TEE W",
-   "nota": "Mujer",
-   "color": null,
-   "foto": "salomon-pulsar/4.jpg",
-   "precio": 36999,
-   "antes": null,
-   "talles": [],
-   "sistema": null
-  },
-  {
-   "tienda": "Salomon Argentina",
-   "url": "https://salomonstore.com.ar/products/pulsar-trail-m",
-   "nombre": "PULSAR TRAIL",
-   "nota": "Hombre",
-   "color": null,
-   "foto": "salomon-pulsar/3.jpg",
-   "precio": 179999,
-   "antes": null,
-   "talles": [
-    "44.5",
-    "45",
-    "47"
-   ],
-   "sistema": "AR"
-  },
-  {
-   "tienda": "Salomon Argentina",
    "url": "https://salomonstore.com.ar/products/pulsar-m",
    "nombre": "Salomon Pulsar ",
    "nota": "Hombre",
    "color": null,
-   "foto": "salomon-pulsar/1.png",
+   "foto": "salomon-pulsar/1.jpg",
    "precio": 269999,
    "antes": null,
    "talles": [
@@ -15860,7 +15914,7 @@
    "nombre": "Salomon Pulsar ",
    "nota": "Mujer",
    "color": null,
-   "foto": "salomon-pulsar/2.png",
+   "foto": "salomon-pulsar/2.jpg",
    "precio": 269999,
    "antes": null,
    "talles": [

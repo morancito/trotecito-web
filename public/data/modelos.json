@@ -18220,6 +18220,87 @@
    "ar": true,
    "borrador": true,
    "fotos": []
+  },
+  {
+   "m": "Adidas",
+   "tipo": "Neutra",
+   "terreno": "Asfalto",
+   "pl": "Sin placa",
+   "colores": [],
+   "ar": true,
+   "borrador": true,
+   "tiendas": [],
+   "fotos": [],
+   "id": 147,
+   "slug": "adidas-response-runner-2",
+   "mod": "Response Runner",
+   "ver": "2",
+   "uso": "Iniciación",
+   "usos": [
+    "Iniciación",
+    "Rodaje diario"
+   ],
+   "esp": "Cloudfoam",
+   "peso": 317,
+   "drop": 8,
+   "talon": 36,
+   "ante": 28,
+   "corredor": {
+    "nivel": "Principiante",
+    "ritmo": "6:00 min/km o más lento",
+    "peso": "Hasta 85 kg",
+    "distancia": "Hasta 10K"
+   },
+   "evitar": "buscás ir rápido o hacer fondos largos: es pesada y la espuma es básica.",
+   "fuente": [
+    "SportsShoes",
+    "https://www.sportsshoes.com/product/adi18318/adidas--response-runner-2-men's-running-shoes---aw26-adi18287"
+   ],
+   "fuente2": [
+    "adidas",
+    "https://www.adidas.com.ph/response-runner-2-shoes/KJ1745.html"
+   ]
+  },
+  {
+   "m": "Adidas",
+   "tipo": "Neutra",
+   "terreno": "Asfalto",
+   "pl": "Sin placa",
+   "colores": [],
+   "ar": true,
+   "borrador": true,
+   "tiendas": [],
+   "fotos": [],
+   "id": 148,
+   "slug": "adidas-response-2",
+   "mod": "Response",
+   "ver": "2",
+   "uso": "Rodaje diario",
+   "usos": [
+    "Rodaje diario",
+    "Iniciación"
+   ],
+   "esp": "Cloudfoam+",
+   "peso": 298,
+   "drop": 11,
+   "talon": 38,
+   "ante": 27,
+   "horma": "ancha",
+   "corredor": {
+    "nivel": "Principiante",
+    "ritmo": "6:00 min/km o más lento",
+    "peso": "Hasta 90 kg",
+    "distancia": "Hasta 15K"
+   },
+   "evitar": "buscás una zapa viva para ir rápido: la espuma devuelve poca energía.",
+   "fuente": [
+    "RunRepeat",
+    "https://runrepeat.com/adidas-response-2"
+   ],
+   "fuente2": [
+    "adidas",
+    "https://www.adidas.co.uk/response-2-running-shoes/KJ1762.html"
+   ]
   }
  ]
 }

@@ -441,7 +441,6 @@
      "fecha": "04/12/2026",
      "talles": [
       "39",
-      "41",
       "41.5",
       "42",
       "43",
@@ -3913,22 +3912,7 @@
    "uso": "Competencia",
    "esp": "FF Turbo+ + FF Blast+",
    "pl": "Carbono",
-   "tiendas": [
-    {
-     "tienda": "Asics",
-     "precio": 399900,
-     "cuotas": "6 cuotas sin interés",
-     "url": "https://www.asics.com.ar/1012b676-600-zapatilla-asics-magic-speed-4-w/p",
-     "fecha": "03/12/2026",
-     "nota": "Mujer",
-     "talles": [
-      "35.5",
-      "37"
-     ],
-     "sistema": "AR",
-     "sinStock": true
-    }
-   ],
+   "tiendas": [],
    "colores": [],
    "id": 22,
    "slug": "asics-magic-speed-4",
@@ -4226,7 +4210,6 @@
      "nota": "Hombre",
      "talles": [
       "7",
-      "7.5",
       "8",
       "8.5",
       "9",
@@ -8219,11 +8202,10 @@
     },
     {
      "tienda": "NewSport",
-     "precio": 132999,
-     "cuotas": "6 cuotas sin interés",
+     "precio": 189999,
+     "cuotas": "9 cuotas sin interés",
      "url": "https://www.newsport.com.ar/zapatillas-nike-running-quest-6-hombre-fd6033011/p",
      "fecha": "04/12/2026",
-     "antes": 190000,
      "nota": "Hombre",
      "talles": [
       "37.5",
@@ -10075,7 +10057,7 @@
     },
     {
      "tienda": "NewSport",
-     "precio": 259999,
+     "precio": 399999,
      "cuotas": "9 cuotas sin interés",
      "url": "https://www.newsport.com.ar/zapatillas-nike-outdoor-zegama-2-hombre-fd5190303/p",
      "fecha": "04/12/2026",
@@ -10084,8 +10066,7 @@
       "43",
       "44"
      ],
-     "sistema": "AR",
-     "antes": 400000
+     "sistema": "AR"
     },
     {
      "tienda": "Nike",
@@ -11028,7 +11009,6 @@
       "40",
       "41",
       "41.5",
-      "42",
       "43",
       "43.5",
       "45"
@@ -11127,7 +11107,7 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 276000,
+     "precio": 295300,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-mach-7-running-training-hombre-frost-neon-yuzu-1171904-fyz/",
      "fecha": "04/12/2026",
@@ -11296,11 +11276,11 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 250200,
+     "precio": 267750,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-arahi-8-pronador-mujer/",
      "fecha": "04/12/2026",
-     "antes": 278000,
+     "antes": 297500,
      "nota": "Mujer",
      "talles": [
       "36"
@@ -11309,11 +11289,11 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 250200,
+     "precio": 267750,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-arahi-8-pronador-hombre/",
      "fecha": "04/12/2026",
-     "antes": 278000,
+     "antes": 297500,
      "nota": "Hombre",
      "talles": [
       "41",
@@ -11480,7 +11460,7 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 191200,
+     "precio": 204560,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-rincon-4-hombre/",
      "fecha": "04/12/2026",
@@ -11489,7 +11469,7 @@
       "43"
      ],
      "sistema": "AR",
-     "antes": 239000
+     "antes": 255700
     }
    ],
    "colores": [],
@@ -11730,11 +11710,11 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 279000,
+     "precio": 298530,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-speedgoat-6-hombre4/",
      "fecha": "04/12/2026",
-     "antes": 310000,
+     "antes": 331700,
      "nota": "Hombre",
      "talles": [
       "41",
@@ -11912,7 +11892,7 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 345150,
+     "precio": 369270,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-mafate-5-hombre1/",
      "fecha": "04/12/2026",
@@ -11921,7 +11901,7 @@
       "45.5"
      ],
      "sistema": "AR",
-     "antes": 383500
+     "antes": 410300
     }
    ],
    "colores": [],
@@ -12023,7 +12003,7 @@
     },
     {
      "tienda": "Universo Aventura",
-     "precio": 254500,
+     "precio": 272300,
      "cuotas": "6 cuotas sin interés",
      "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-torrent-4-hombre/",
      "fecha": "04/12/2026",
@@ -13620,7 +13600,8 @@
       "42",
       "42.5"
      ],
-     "sistema": "AR"
+     "sistema": "AR",
+     "sinStock": true
     },
     {
      "tienda": "Sportline",
@@ -13738,7 +13719,8 @@
       "42",
       "42.5"
      ],
-     "sistema": "AR"
+     "sistema": "AR",
+     "sinStock": true
     },
     {
      "tienda": "Dexter",
@@ -15205,7 +15187,6 @@
       "39.5",
       "41.5",
       "42",
-      "43",
       "43.5",
       "45"
      ],
@@ -16749,8 +16730,7 @@
       "36",
       "37",
       "37.5",
-      "39",
-      "40"
+      "39"
      ],
      "sistema": "AR"
     }

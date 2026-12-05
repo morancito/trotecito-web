@@ -4,16 +4,13 @@ name: Actualizar precios
 # Cloudflare ve el cambio en main y publica el sitio solo.
 # Arranca de dos maneras:
 #  - apenas termina "Importar precios manuales" (lo dispara el programa de la compu a las 08:30 y 12:30): es puntual;
-#  - por horario, como respaldo: cuatro horarios (08:07, 12:07, 16:07 y 20:07 de Argentina) porque GitHub arranca las
-#    programadas con horas de atraso y a veces se saltea alguna. Si ya hubo una actualización de precios hace menos de
+#  - por horario, como respaldo: se agenda cada hora (a los :07) porque GitHub arranca las programadas con horas de
+#    atraso y se saltea muchas (el 05/12 no corrió ninguna entre las 01:13 y las 12:33). Si ya hubo una actualización de precios hace menos de
 #    5 horas (se mira el último commit "Precios del", no la última corrida: una corrida que se salteó no cuenta), no hace nada.
 # También se puede correr a mano desde la pestaña Actions.
 on:
   schedule:
-    - cron: "7 11 * * *"
-    - cron: "7 15 * * *"
-    - cron: "7 19 * * *"
-    - cron: "7 23 * * *"
+    - cron: "7 * * * *"
   workflow_run:
     workflows: ["Importar precios manuales"]
     types: [completed]

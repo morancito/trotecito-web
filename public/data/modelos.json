@@ -18966,7 +18966,6 @@
    "pl": "Sin placa",
    "colores": [],
    "ar": true,
-   "borrador": true,
    "tiendas": [
     {
      "tienda": "Dexter",
@@ -19132,7 +19131,12 @@
      "sistema": "AR"
     }
    ],
-   "fotos": [],
+   "fotos": [
+    "fotos/adidas-response-runner-2/1.webp?v=2e116e11",
+    "fotos/adidas-response-runner-2/2.webp?v=44c65c41",
+    "fotos/adidas-response-runner-2/3.webp?v=7ae00e1f",
+    "fotos/adidas-response-runner-2/4.webp?v=ca3d6a0f"
+   ],
    "id": 147,
    "slug": "adidas-response-runner-2",
    "mod": "Response Runner",
@@ -19170,7 +19174,6 @@
    "pl": "Sin placa",
    "colores": [],
    "ar": true,
-   "borrador": true,
    "tiendas": [
     {
      "tienda": "Dexter",
@@ -19399,7 +19402,12 @@
      "sistema": "AR"
     }
    ],
-   "fotos": [],
+   "fotos": [
+    "fotos/adidas-response-2/1.webp?v=e01d49b0",
+    "fotos/adidas-response-2/2.webp?v=13492675",
+    "fotos/adidas-response-2/3.webp?v=f9caf9eb",
+    "fotos/adidas-response-2/4.webp?v=3fa7e5c8"
+   ],
    "id": 148,
    "slug": "adidas-response-2",
    "mod": "Response",

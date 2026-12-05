@@ -908,6 +908,22 @@
       "10"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 329999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-nike-running-vomero-18-mujer-hm6804012/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "39.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -1347,6 +1363,20 @@
       "43.5",
       "44",
       "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 299999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-nike-running-structure-26-mujer-hj1101113/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "36",
+      "39.5"
      ],
      "sistema": "AR"
     }
@@ -2224,6 +2254,27 @@
       "39.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 299999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-adizero-boston-13-mujer-lila.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -2504,6 +2555,20 @@
      "cuotas": "6 cuotas sin interés",
      "url": "https://voraxrunning.com.ar/productos/adidas-supernova-rise-3-1cb37/",
      "fecha": "04/12/2026"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 279999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-supernova-rise-3-mujer-azulino.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -3120,6 +3185,33 @@
       "40"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Asics",
+     "precio": 339900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.asics.com.ar/1012b765-402-zapatilla-asics-novablast-5-w-1/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "36"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 255920,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-asics-novablast-5-tokyo-mujer/",
+     "fecha": "05/12/2026",
+     "antes": 319900,
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "40.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [
@@ -3552,6 +3644,18 @@
       "38.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Asics",
+     "precio": 299900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.asics.com.ar/1012b843-600-zapatilla-asics-gt-2000-14-w-1/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -3912,7 +4016,22 @@
    "uso": "Competencia",
    "esp": "FF Turbo+ + FF Blast+",
    "pl": "Carbono",
-   "tiendas": [],
+   "tiendas": [
+    {
+     "tienda": "Asics",
+     "precio": 399900,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.asics.com.ar/1012b676-600-zapatilla-asics-magic-speed-4-w/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "37",
+      "38.5"
+     ],
+     "sistema": "AR"
+    }
+   ],
    "colores": [],
    "id": 22,
    "slug": "asics-magic-speed-4",
@@ -4138,6 +4257,21 @@
      "nota": "Hombre",
      "talles": [
       "9"
+     ],
+     "sistema": "US"
+    },
+    {
+     "tienda": "New Balance",
+     "precio": 219999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.newbalance.com.ar/mujer-zapatillas-N1T000254.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "5.5",
+      "6.5",
+      "9",
+      "9.5"
      ],
      "sistema": "US"
     }
@@ -4426,6 +4560,32 @@
      ],
      "sistema": "AR",
      "sinStock": true
+    },
+    {
+     "tienda": "Saucony",
+     "precio": 90450,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://saucony.com.ar/productos/zapatilla-hombre-guide-18-peel-navy/",
+     "fecha": "05/12/2026",
+     "antes": 180900,
+     "nota": "Hombre",
+     "talles": [
+      "14"
+     ],
+     "sistema": "US"
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 126630,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-saucony-guide-18-hombre/",
+     "fecha": "05/12/2026",
+     "antes": 180900,
+     "nota": "Hombre",
+     "talles": [
+      "43.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -4685,6 +4845,21 @@
       "43.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Saucony",
+     "precio": 299900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://saucony.com.ar/productos/zapatilla-hombre-endorphin-pro-5-citron-black/",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "9",
+      "9.5",
+      "10",
+      "10.5"
+     ],
+     "sistema": "US"
     }
    ],
    "colores": [],
@@ -4816,6 +4991,18 @@
      ],
      "sistema": "AR",
      "antes": 199999
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 199999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-puma-running-velocity-nitro-4-mujer-31114101/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "39.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -5106,6 +5293,18 @@
       "44.5",
       "45",
       "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 289999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/deviate-nitro-4-wns-480020031212409/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37.5"
      ],
      "sistema": "AR"
     }
@@ -5688,6 +5887,19 @@
      "talles": [
       "43",
       "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 269999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-on-running-cloudsurfer-next-mujer-3we30051025/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "38",
+      "38.5"
      ],
      "sistema": "AR"
     }
@@ -6945,6 +7157,19 @@
       "37.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 153999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/ua-infinite-pro-048020027190101/p",
+     "fecha": "05/12/2026",
+     "antes": 219999,
+     "nota": "Hombre",
+     "talles": [
+      "41"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -7367,6 +7592,19 @@
       "46"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Saucony",
+     "precio": 279930,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://saucony.com.ar/productos/zapatilla-unisex-endorphin-elite-2-citron-black/",
+     "fecha": "05/12/2026",
+     "antes": 399900,
+     "nota": "Unisex",
+     "talles": [
+      "7"
+     ],
+     "sistema": "US"
     }
    ],
    "colores": [],
@@ -7709,6 +7947,18 @@
       "40.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Asics",
+     "precio": 299900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.asics.com.ar/1012b776-700-zapatilla-asics-dynablast-5-w-1/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -7864,6 +8114,18 @@
       "42",
       "43",
       "43.5",
+      "44"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 449999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-nike-running-pegasus-premium-hombre-hq2592005/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
       "44"
      ],
      "sistema": "AR"
@@ -9214,6 +9476,32 @@
       "39"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 224999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-ultraboost-5-hombre-id8817/p",
+     "fecha": "05/12/2026",
+     "antes": 300000,
+     "nota": "Hombre",
+     "talles": [
+      "39"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 149999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/ultraboost-5-004020000id8819/p",
+     "fecha": "05/12/2026",
+     "antes": 249999,
+     "nota": "Hombre",
+     "talles": [
+      "38.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -9759,6 +10047,23 @@
       "45"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 219999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-puma-velocity-nitro-5-roja.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "40",
+      "41",
+      "41.5",
+      "43",
+      "43.5",
+      "44"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -10098,6 +10403,20 @@
       "41"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 399999,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-nike-outdoor-zegama-2-mujer-fd5191008/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "39.5",
+      "41"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -10202,6 +10521,18 @@
      ],
      "sistema": "AR",
      "antes": 319900
+    },
+    {
+     "tienda": "Asics",
+     "precio": 339900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.asics.com.ar/1012b768-002-zapatilla-asics-gel-trabuco-13-w-1/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -10453,6 +10784,20 @@
       "43",
       "43.5",
       "44"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 101694,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-saucony-outdoor-peregrine-15-hombre-s20990245/p",
+     "fecha": "05/12/2026",
+     "antes": 184900,
+     "nota": "Hombre",
+     "talles": [
+      "44",
+      "46"
      ],
      "sistema": "AR"
     }
@@ -10789,6 +11134,35 @@
       "7"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "Gostore",
+     "precio": 276500,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://gostore.com.ar/m-clifton-101162030-bblc-hot000014015.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "40",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 276500,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-hoka-clifton-10-mujer3/",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "36"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -10906,6 +11280,21 @@
      "talles": [
       "35",
       "35.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 321999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-running-hoka-bondi-9-de-hombre-1162011mvr-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "40",
+      "41.5",
+      "42",
+      "43.5"
      ],
      "sistema": "AR"
     }
@@ -12358,6 +12747,65 @@
      "cuotas": "6 cuotas sin interés",
      "url": "https://voraxrunning.com.ar/productos/salomon-ultra-glide-4-1r7jy/",
      "fecha": "04/12/2026"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 249999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-salomon-ultra-glide-4-de-hombre-17479569-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39.5",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 269999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/ultra-glide-4-m",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39.5",
+      "41",
+      "42",
+      "42.5",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 269999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/ultra-glide-4-w",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -13325,6 +13773,20 @@
       "10.5"
      ],
      "sistema": "US"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 145139,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-saucony-running-hurricane-25-hombre-s21026120/p",
+     "fecha": "05/12/2026",
+     "antes": 241900,
+     "nota": "Hombre",
+     "talles": [
+      "42",
+      "43.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -13548,6 +14010,59 @@
      ],
      "sistema": "AR",
      "sinStock": true
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 249999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-saucony-xodus-ultra-4-de-mujer-s1016261005-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 249999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-saucony-xodus-ultra-4-de-hombre-s1016171009-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "41.5",
+      "42",
+      "43"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 249900,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-saucony-xodus-ultra-4-trail-running-hombre-black-rust-s101617-1009/",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "41.5",
+      "43",
+      "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Universo Aventura",
+     "precio": 249900,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.universoaventura.com.ar/productos/zapatillas-saucony-xodus-ultra-4-mujer-trail-running-1hkcs/",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37",
+      "39"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -13785,6 +14300,19 @@
       "43",
       "44",
       "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 125999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/nike-air-winflo-11-077020fj9509402/p",
+     "fecha": "05/12/2026",
+     "antes": 199999,
+     "nota": "Hombre",
+     "talles": [
+      "44"
      ],
      "sistema": "AR"
     }
@@ -14668,6 +15196,20 @@
       "43.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 160999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-saucony-running-triumph-23-hombre-s21023200/p",
+     "fecha": "05/12/2026",
+     "antes": 230000,
+     "nota": "Hombre",
+     "talles": [
+      "43.5",
+      "44"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -14818,6 +15360,19 @@
       "42",
       "43",
       "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 241989,
+     "cuotas": "9 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-saucony-running-hurricane-26-mujer-s1011061016/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37.5",
+      "38"
      ],
      "sistema": "AR"
     }
@@ -15126,6 +15681,19 @@
       "43.5"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Saucony Argentina",
+     "precio": 234900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://saucony.com.ar/productos/zapatilla-mujer-endorphin-azura-white-splash/",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "7",
+      "8"
+     ],
+     "sistema": "US"
     }
    ],
    "colores": [],
@@ -15424,6 +15992,30 @@
      "talles": [
       "37",
       "39"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Saucony Argentina",
+     "precio": 119900,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://saucony.com.ar/productos/zapatilla-mujer-cohesion-19-ivory-aureate/",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "7.5"
+     ],
+     "sistema": "US"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 119899,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-saucony-running-cohesion-19-mujer-s1019221001/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "37"
      ],
      "sistema": "AR"
     }
@@ -16186,6 +16778,19 @@
       "47"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 137999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-salomon-running-aero-blaze-3-mujer-478750/p",
+     "fecha": "05/12/2026",
+     "antes": 230000,
+     "nota": "Mujer",
+     "talles": [
+      "36"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -16733,6 +17338,41 @@
       "39"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/speedcross-6-gtx",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 279999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/speedcross-6-gtx-w",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35",
+      "35.5",
+      "37",
+      "38.5",
+      "39",
+      "40",
+      "40.5"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -16893,6 +17533,51 @@
      "nota": "Mujer",
      "talles": [
       "40.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 169999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/alphaglide-w",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35",
+      "35.5",
+      "36",
+      "37",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "40",
+      "40.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 169999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/alphaglide-m",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "42.5",
+      "43",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
      ],
      "sistema": "AR"
     }
@@ -17091,6 +17776,23 @@
       "44.5",
       "45",
       "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Salomon Argentina",
+     "precio": 179999,
+     "cuotas": "Consultar en la tienda",
+     "url": "https://salomonstore.com.ar/products/supercross-4-m",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39",
+      "44",
+      "44.5",
+      "45",
+      "46",
+      "47"
      ],
      "sistema": "AR"
     }
@@ -18174,6 +18876,42 @@
       "41"
      ],
      "sistema": "AR"
+    },
+    {
+     "tienda": "Dexter",
+     "precio": 159999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-olympikus-corre-grafeno-3/OLK43245330RJ-NJ.html",
+     "fecha": "05/12/2026",
+     "antes": 199999,
+     "talles": [
+      "37",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 159999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-olympikus-corre-grafeno-3/OLK43245330RJ-NJ.html",
+     "fecha": "05/12/2026",
+     "antes": 199999,
+     "talles": [
+      "37",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+     ],
+     "sistema": "AR"
     }
    ],
    "colores": [],
@@ -18229,7 +18967,171 @@
    "colores": [],
    "ar": true,
    "borrador": true,
-   "tiendas": [],
+   "tiendas": [
+    {
+     "tienda": "Dexter",
+     "precio": 99999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-adidas-response-runner-2-hombre/ADKK4297.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "38",
+      "38.5",
+      "39.5",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 84999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-adidas-response-runner-2-unisex-6kj1736-000/p",
+     "fecha": "05/12/2026",
+     "antes": 99999,
+     "nota": "Unisex",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 99999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-adidas-response-runner-2-hombre/ADKK4297.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "38",
+      "38.5",
+      "39.5",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 99999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-response-runner-2-unisex-kj1735/p",
+     "fecha": "05/12/2026",
+     "nota": "Unisex",
+     "talles": [
+      "34.5",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 99999,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-response-runner-2-negra-1.html",
+     "fecha": "05/12/2026",
+     "talles": [
+      "45",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 99999,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-response-runner-2-unisex-lila.html",
+     "fecha": "05/12/2026",
+     "nota": "Unisex",
+     "talles": [
+      "34.5",
+      "35.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Open Sports",
+     "precio": 99999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.opensports.com.ar/zapatillas-adidas-response-runner-2-kj1737.html",
+     "fecha": "05/12/2026",
+     "talles": [
+      "39",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 99999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/response-runner-2-004020000kk4302/p",
+     "fecha": "05/12/2026",
+     "nota": "Unisex",
+     "talles": [
+      "35.5",
+      "42"
+     ],
+     "sistema": "AR"
+    }
+   ],
    "fotos": [],
    "id": 147,
    "slug": "adidas-response-runner-2",
@@ -18269,7 +19171,234 @@
    "colores": [],
    "ar": true,
    "borrador": true,
-   "tiendas": [],
+   "tiendas": [
+    {
+     "tienda": "Dexter",
+     "precio": 149999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-adidas-response-2-hombre/ADKJ1750.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "41",
+      "41.5",
+      "42",
+      "43.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Dexter",
+     "precio": 149999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.dexter.com.ar/zapatillas-running-adidas-response-2-mujer/ADKK4285.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 149999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-adidas-response-2-de-hombre-6kj1749-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sporting",
+     "precio": 149999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.sporting.com.ar/zapatillas-adidas-response-2-de-mujer-6kk4285-000/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 149999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-adidas-response-2-hombre/ADKJ1752.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "38",
+      "39",
+      "39.5",
+      "40",
+      "41.5",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Stock Center",
+     "precio": 149999,
+     "cuotas": "2 cuotas sin interés",
+     "url": "https://www.stockcenter.com.ar/zapatillas-running-adidas-response-2-mujer/ADKK4285.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "36.5",
+      "37.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 149999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-response-2-mujer-kk4285/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "41",
+      "41.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "NewSport",
+     "precio": 149999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.newsport.com.ar/zapatillas-adidas-running-response-2-hombre-kj1748/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "38.5",
+      "39",
+      "39.5",
+      "40",
+      "41",
+      "41.5",
+      "42",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 149999,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-response-2-gris-1.html",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "39",
+      "39.5",
+      "43",
+      "43.5",
+      "44",
+      "45",
+      "45.5",
+      "46"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Solo Deportes",
+     "precio": 149999,
+     "cuotas": "3 cuotas sin interés",
+     "url": "https://www.solodeportes.com.ar/zapatillas-de-running-adidas-response-2-mujer-blanca.html",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "34.5",
+      "35.5",
+      "41",
+      "41.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Open Sports",
+     "precio": 149999,
+     "cuotas": "12 cuotas sin interés",
+     "url": "https://www.opensports.com.ar/zapatillas-adidas-response-2-kj1768.html",
+     "fecha": "05/12/2026",
+     "talles": [
+      "34.5"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 149999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/response-2-w-004020000kk4285/p",
+     "fecha": "05/12/2026",
+     "nota": "Mujer",
+     "talles": [
+      "35.5",
+      "36",
+      "36.5",
+      "37.5",
+      "38",
+      "38.5",
+      "39",
+      "39.5",
+      "40"
+     ],
+     "sistema": "AR"
+    },
+    {
+     "tienda": "Sportline",
+     "precio": 149999,
+     "cuotas": "6 cuotas sin interés",
+     "url": "https://www.sportline.com.ar/response-2-m-004020000kj1748/p",
+     "fecha": "05/12/2026",
+     "nota": "Hombre",
+     "talles": [
+      "41.5",
+      "43",
+      "43.5"
+     ],
+     "sistema": "AR"
+    }
+   ],
    "fotos": [],
    "id": 148,
    "slug": "adidas-response-2",

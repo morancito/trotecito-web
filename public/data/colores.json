@@ -12277,38 +12277,6 @@
  ],
  "salomon-pulsar": [
   {
-   "n": "Rosa",
-   "hex": [
-    "#FEC5C4"
-   ],
-   "foto": "fotos/salomon-pulsar/c-734bd81c.webp",
-   "tienda": "Salomon Argentina",
-   "url": "https://salomonstore.com.ar/products/pulsar-ls-tee-w",
-   "precio": 36999,
-   "nota": "Mujer",
-   "fecha": "05/12/2026",
-   "otras": []
-  },
-  {
-   "n": "Azul marino y gris",
-   "hex": [
-    "#343A64",
-    "#A5ACB6"
-   ],
-   "foto": "fotos/salomon-pulsar/c-8edbf052.webp",
-   "tienda": "Salomon Argentina",
-   "url": "https://salomonstore.com.ar/products/pulsar-trail-m",
-   "precio": 179999,
-   "nota": "Hombre",
-   "talles": [
-    "44.5",
-    "45"
-   ],
-   "sistema": "AR",
-   "fecha": "05/12/2026",
-   "otras": []
-  },
-  {
    "n": "Rojo y blanco",
    "hex": [
     "#BB3033",

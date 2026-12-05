@@ -38,7 +38,7 @@ export const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(
 export const MARCAS = ["kiprun", "olympikus", "nike", "adidas", "asics", "new balance", "saucony", "puma", "brooks", "on", "hoka", "mizuno", "under armour", "salomon", "topper", "reebok", "fila", "diadora", "la sportiva", "nnormal", "dynafit", "merrell", "columbia", "altra"];
 /* palabras que indican otra versión del modelo: si aparecen en la tienda y no en nuestro modelo, no es el mismo */
 const VARIANTES = ["exo", "breeze", "lab", "grvl", "gravel", "quiver", "equipe", "storm", "proto", "trail", "gtx", "gore", "plus", "premium", "max", "elite", "pro", "tr", "ultra", "mid", "speed", "sl", "lite", "flow", "next", "rise", "stride", "hyper", "prime", "se", "luxe", "boa", "evo", "x", "control", "tempo", "mary", "jane", "shield", "winter", "spike", "spikes", "atr", "runner", "super"];
-const NO_ZAPA = /\b(buzo|remera|media|medias|short|gorra|gorro|visera|mochila|bolso|duffle|chaleco|bidon|rinonera|cinturon|guantes|polainas|campera|calza|musculosa|ojotas?|gafas|anteojos|sandalia|bota|botas|botin|botines|kids|nino|nina|junior|jr|gs|ps|td|bebe)\b/;
+const NO_ZAPA = /\b(buzo|remera|media|medias|short|gorra|gorro|visera|mochila|bolso|duffle|chaleco|bidon|rinonera|cinturon|guantes|polainas|campera|calza|musculosa|tee|tees|shirt|camiseta|jacket|chaqueta|pantalon|pants|tights|hoodie|vest|bra|sock|socks|ojotas?|gafas|anteojos|sandalia|bota|botas|botin|botines|kids|nino|nina|junior|jr|gs|ps|td|bebe)\b/;
 export const generoDe = s => { const t = ` ${norm(s)} `; return / (mujer|woman|women|womens|wmns|w|dama) /.test(t) ? "Mujer" : / (hombre|man|men|mens|m|caballero) /.test(t) ? "Hombre" : / unisex /.test(t) ? "Unisex" : ""; };
 
 const OTRAS_LINEAS = ["duramo", "runfalcon", "galaxy", "response", "supernova", "adistar", "ultraboost", "questar", "solarglide", "dropset", "rapidmove"];
@@ -46,6 +46,8 @@ export function coincide(m, nombre, url) {
   let ruta = ""; try { ruta = new URL(url).pathname; ruta = decodeURIComponent(ruta); } catch {}   // hay tiendas con % sueltos en la dirección
   const t = ` ${norm(nombre + " " + ruta)} `.replace(/ gore tex /g, " gtx ");
   if (NO_ZAPA.test(t)) return false;
+  /* palabras que en esta tienda marcan otro producto con el mismo nombre ("Pulsar Trail" no es la Pulsar): campo noEs del modelo */
+  if ((m.noEs || []).some(w => t.includes(` ${norm(w)} `))) return false;
   const marca = norm(m.m);
   if (MARCAS.some(b => b !== marca && t.includes(` ${b} `)) && !t.includes(` ${marca} `)) return false;
   const tokens = norm(`${m.mod} ${m.ver}`).split(" ").filter(x => x && !["gel", "fresh", "foam", "fuelcell", "adizero", "terrex", "zoom", "air"].includes(x));

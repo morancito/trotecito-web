@@ -3061,13 +3061,13 @@
     "distancia": "Hasta 10K"
    },
    "evitar": "hacés fondos largos o entrenamientos exigentes: tiene amortiguación básica.",
-   "fuente2": [
-    "Correr una Maratón",
-    "https://www.correrunamaraton.com/comparar/zapatillas-running/adidas-duramo-sl-2/"
-   ],
    "usos": [
     "Iniciación",
     "Rodaje diario"
+   ],
+   "fuente": [
+    "Correr una Maratón",
+    "https://www.correrunamaraton.com/comparar/zapatillas-running/adidas-duramo-sl-2/"
    ]
   },
   {
@@ -17186,6 +17186,9 @@
    "fuente": [
     "Running Warehouse",
     "https://www.runningwarehouse.com/Salomon_Pulsar/descpage-SAPULM4.html"
+   ],
+   "noEs": [
+    "trail"
    ]
   },
   {

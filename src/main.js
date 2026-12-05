@@ -340,8 +340,11 @@ function contarOpciones() {
     const [k, v] = em.dataset.n.split("|");
     const f = { gen: d => d.todas.some(t => paraGen(t, v)), uso: d => d.usos.includes(v), am: d => nivelAm(d) === v, marca: d => d.m === v, pis: d => !v || d.tipo === v, kg: d => !+v || pesoOk(d, +v), desc: d => desc(d) > 0.01, placa: d => conPlaca(d),
       drop: d => enFranja(dropDe(d), DROPS, new Set([v])), gr: d => enFranja(d.peso, GRAMOS, new Set([v])), horma: d => d.horma === v, stock: d => !!d.min }[k];
-    const n = DATA.filter(d => pasa(d, k) && f(d)).length;
-    em.textContent = n; em.closest(".op").classList.toggle("cero", n === 0);
+    const n = DATA.filter(d => pasa(d, k) && f(d)).length, op = em.closest(".op"), inp = op.querySelector("input");
+    /* "talles de": no saca zapas de la lista (las ordena y les pone el precio de ese talle), así que un número confundiría */
+    em.textContent = k === "gen" ? "" : n; op.classList.toggle("cero", n === 0 && k !== "gen");
+    /* una opción que dejaría la lista vacía no se puede tocar (salvo que ya esté marcada, para poder sacarla) */
+    if (k !== "gen") inp.disabled = n === 0 && !inp.checked;
   });
 }
 function chipsActivos() {
@@ -584,7 +587,7 @@ function todasLasTiendas(d, resto) {
   const sinTu = TALLE ? d.todas.filter(x => paraGen(x) && estadoTalle(x) === false) : [];
   const otroGen = GEN ? d.todas.filter(x => !paraGen(x)) : [];
   if (!resto.length && !sinTu.length && !otroGen.length) return "";
-  const total = d.tiendas.length + sinTu.length + otroGen.length;
+  const total = new Set([...d.tiendas, ...sinTu, ...otroGen].map(x => x.tienda)).size;   // tiendas distintas, no publicaciones (hombre y mujer de la misma tienda son una)
   return `<div class="tiendas-box"><h3 class="tiendas-h">Todas las opciones para comprar <span>${total} ${total === 1 ? "tienda" : "tiendas"}</span></h3>
     <p class="tiendas-fr">Precios chequeados ${d.todas.every(x => diasDe(x.fecha) === 0) ? "hoy" : "entre hoy y ayer"}. Si una tienda no responde o sacó el producto, no la mostramos.</p>
     ${resto.length ? `<ul class="tiendas">${resto.map(x => filaTienda(x)).join("")}</ul>` : ""}

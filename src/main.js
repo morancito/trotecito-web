@@ -6,7 +6,7 @@ import { perfil, topY, RM } from "./forma.js";
 import { grafico, montarGrafico, variacion } from "./precios.js";
 import { PREGUNTAS, recomendar, rangoKg, opTexto, aplica, DIST_TXT } from "./recomendador.js";
 import { medir, medirVisita } from "./medir.js";
-import { buscarModelo, reemplazos, sugerir, versionDe } from "./reemplazo.js";
+import { buscarModelo, reemplazos, sugerir, versionDe, norm } from "./reemplazo.js";
 import { Pisada } from "./pisada.js";
 import { bloqueLab, montarOpiniones } from "./opiniones.js";
 
@@ -293,7 +293,7 @@ $("#fpCerrar").onclick = $("#fpVer").onclick = () => abrirF(false);
 $("#fAbrir").onclick = () => abrirF(true);
 $("#fAbrir").setAttribute("aria-controls", "fpanel");
 $("#fOrden").onchange = e => { st.orden = e.target.value; render(); };
-let busqT; const medirBusqueda = (desde) => { if (st.q.length >= 3) medir("busqueda", { q: st.q, n: lista().length, desde }); };
+let busqT; const medirBusqueda = (desde) => { if (st.q.length >= 3) { const n = lista().length; medir("busqueda", { q: st.q, n, desde, ...(avisoQ ? { aviso: avisoQ.tipo } : {}) }); } };
 /* al buscar un modelo se busca en todos los terrenos (y el selector lo muestra); si después elegís uno, se respeta */
 const buscarTodos = () => { if (st.q && st.terreno !== "Todos" && !st._busco) { st._busco = true; setTerreno("Todos"); } if (!st.q) st._busco = false; };
 $("#q").oninput = e => { st.q = e.target.value.trim().toLowerCase(); buscarTodos(); render(); clearTimeout(busqT); busqT = setTimeout(() => medirBusqueda("catalogo"), 1500); };
@@ -308,7 +308,26 @@ function pintarPanel() {
   fp.querySelectorAll(".atajos-p button").forEach(b => b.setAttribute("aria-pressed", st.pmin === Math.max(P_MIN, +b.dataset.pa) && st.pmax === (+b.dataset.pb || P_MAX)));
   pintarRango();
 }
-const pasa = (d, sin) => (!st.q || `${d.m} ${d.mod} ${d.ver} ${d.esp} ${terr(d)}`.toLowerCase().includes(st.q)) && (st.terreno === "Todos" || terr(d) === st.terreno)
+/* búsqueda: sin tildes, en cualquier orden ("pegasus nike") y, si no aparece nada, tolerando errores de tipeo ("supetnova") */
+const ALIAS_Q = { nb: "new balance", ua: "under armour", hoka1: "hoka" };
+const textoDe = d => d._tx || (d._tx = ` ${norm(`${d.m} ${d.mod} ${d.ver} ${d.esp} ${terr(d)}`)} `);
+const tokQ = q => norm(q).split(" ").filter(Boolean).flatMap(t => (ALIAS_Q[t] || t).split(" "));
+function lev(a, b, tope) {
+  if (Math.abs(a.length - b.length) > tope) return tope + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) { const cur = [i]; let min = i;
+    for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], prev[j - 2] + 1); min = Math.min(min, cur[j]); }
+    if (min > tope) return tope + 1; prev = cur; }
+  return prev[b.length];
+}
+const qExacta = (d, ts) => ts.every(t => textoDe(d).includes(t));
+/* cada palabra larga se parece a alguna del nombre (o al principio de una); las cortas y los números tienen que estar */
+const qParecida = (d, ts) => { const pal = textoDe(d).trim().split(" ");
+  return ts.every(t => textoDe(d).includes(t) || t.length >= 4 && !/^\d/.test(t) && pal.some(p => lev(t, p, t.length >= 7 ? 2 : 1) <= (t.length >= 7 ? 2 : 1) || p.length > t.length && lev(t, p.slice(0, t.length), 1) <= 1)); };
+let modoQ = "exacta";
+const qOk = d => { if (!st.q) return true; const ts = tokQ(st.q); return modoQ === "parecida" ? qParecida(d, ts) : qExacta(d, ts); };
+const pasa = (d, sin) => qOk(d) && (sin === "terreno" || st.terreno === "Todos" || terr(d) === st.terreno)
   && (sin === "pis" || !st.pis || d.tipo === st.pis) && (sin === "uso" || !st.uso.size || d.usos.some(u => st.uso.has(u)))
   && (sin === "marca" || !st.marcas.size || st.marcas.has(d.m)) && (sin === "am" || !st.am.size || st.am.has(nivelAm(d)))
   && (sin === "kg" || !st.kg || pesoOk(d, st.kg)) && (sin === "desc" || !st.desc || desc(d) > 0.01) && (sin === "placa" || !st.placa || conPlaca(d))
@@ -342,6 +361,8 @@ function chipsActivos() {
   if (st.desc) c.push(["desc", "Con descuento"]); if (st.placa) c.push(["placa", "Con placa"]);
   return c;
 }
+document.addEventListener("click", e => { if (!e.target.closest("#avisoQuitar")) return;
+  const q = st.q, v = $("#q").value; medir("filtro", { k: "limpiar", v: "aviso-busqueda" }); limpiarTodo(); st.q = q; $("#q").value = v; buscarTodos(); render(); });
 $("#activos").onclick = e => { const b = e.target.closest("button[data-x]"); if (!b) return; const [k, v] = b.dataset.x.split(":");
   if (k === "todo") { medir("filtro", { k: "limpiar", v: "chips" }); limpiarTodo(); return; }
   if (k === "precio") { st.pmin = P_MIN; st.pmax = P_MAX; } else if (["uso", "am", "drop", "gr", "horma"].includes(k)) st[k].delete(v); else if (k === "marca") st.marcas.delete(v);
@@ -373,8 +394,13 @@ function tarjeta(d, i = 9) {
       <div class="bib-foot"><span class="bib-uso">${d.var != null && d.var <= -0.05 ? `<span class="baja" title="El precio más bajo bajó ${Math.round(-d.var * 100)}% desde la última vez que cambió">Bajó ${Math.round(-d.var * 100)}%</span>` : esc(d.uso)}</span>${precioTarjeta(d)}</div></div>
     <button class="cmp" aria-pressed="${on}" aria-label="Comparar ${esc(nombre(d))}" data-c="${d.id}">${on ? "✓" : "+"}</button></a>`;
 }
+let avisoQ = null;   // por qué la lista que se ve no es exactamente "búsqueda + filtros"
 function lista() {
-  const l = DATA.filter(d => pasa(d));
+  avisoQ = null; modoQ = "exacta";
+  if (st.q && !DATA.some(d => qExacta(d, tokQ(st.q)))) { modoQ = "parecida"; if (DATA.some(qOk)) avisoQ = { tipo: "parecida" }; }
+  let l = DATA.filter(d => pasa(d));
+  /* lo que buscó existe, pero los filtros (a veces heredados del recomendador) lo esconden: se muestra igual y se avisa */
+  if (st.q && !l.length) { const sin = DATA.filter(qOk); if (sin.length) { l = sin; avisoQ = { tipo: "filtros", n: sin.length }; } }
   const X = 1e12, o = st.orden;
   return l.sort(o === "peso" ? (a, b) => (a.peso ?? X) - (b.peso ?? X) : o === "stack" ? (a, b) => (b.talon ?? -1) - (a.talon ?? -1)
     : o === "chatas" ? (a, b) => (a.talon ?? X) - (b.talon ?? X) || (a.min ?? X) - (b.min ?? X)
@@ -420,6 +446,12 @@ function render() {
   try { sessionStorage.setItem("tt-ver", JSON.stringify([clave, verN])); } catch {}
   const quedan = Math.max(0, l.length - verN);
   $("#grid").innerHTML = l.slice(0, verN).map((d, i) => tarjeta(d, i)).join(""); $("#empty").hidden = l.length > 0;
+  const av = $("#avisoQ"), qv = esc($("#q").value.trim() || st.q);
+  av.hidden = !avisoQ;
+  if (avisoQ) av.innerHTML = avisoQ.tipo === "filtros"
+    ? `${modoQ === "parecida" ? `No encontré «${qv}» tal cual, y tus filtros escondían ${avisoQ.n === 1 ? "la más parecida" : "las más parecidas"}` : `Tus filtros escondían ${avisoQ.n === 1 ? "la que buscaste" : `las ${avisoQ.n} que coinciden con «${qv}»`}`}: te ${avisoQ.n === 1 ? "la" : "las"} muestro igual. <button type="button" id="avisoQuitar">Quitar filtros</button>`
+    : `No encontré «${qv}» tal cual: ${l.length === 1 ? "esta es la más parecida" : "estas son las más parecidas"}.`;
+  $("#empty").textContent = st.q ? `No tenemos «${$("#q").value.trim() || st.q}» en el catálogo todavía. Probá con la marca o con otro nombre.` : "No hay zapas con esos filtros. Probá sacando alguno.";
   $("#verMas").hidden = !quedan; $("#verMas").textContent = `Ver ${Math.min(quedan, LOTE * 2)} zapas más (quedan ${quedan})`; $("#verMas").dataset.n = LOTE * 2;
   $("#cuenta").textContent = `${l.length} ${l.length === 1 ? "zapa" : "zapas"}`;
   $("#fpVer").textContent = `Ver ${l.length} ${l.length === 1 ? "zapa" : "zapas"}`;

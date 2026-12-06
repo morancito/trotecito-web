@@ -1,10 +1,16 @@
 // Cloudflare Workers: publica el sitio estático que arma `npm run build` en la carpeta dist.
 // Las rutas del sitio son con # (ej. /#catalogo), así que no hace falta redirigir nada al index.
+// worker/cron.js: además dispara el robot de precios en GitHub a las 08:07, 12:07, 16:07 y 20:07 de Argentina (ver el archivo).
 {
   "name": "trotecito-web",
   "compatibility_date": "2026-10-01",
+  "main": "worker/cron.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
+  },
+  "triggers": {
+    "crons": ["7 11,15,19,23 * * *"]
   }
 }

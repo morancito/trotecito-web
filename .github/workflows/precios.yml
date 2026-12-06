@@ -4,17 +4,24 @@ name: Actualizar precios
 # Cloudflare ve el cambio en main y publica el sitio solo.
 # Arranca de dos maneras:
 #  - apenas termina "Importar precios manuales" (lo dispara el programa de la compu a las 08:30 y 12:30): es puntual;
-#  - por horario, como respaldo: se agenda cada hora (a los :07) porque GitHub arranca las programadas con horas de
-#    atraso y se saltea muchas (el 05/12 no corrió ninguna entre las 01:13 y las 12:33). Si ya hubo una actualización de precios hace menos de
-#    5 horas (se mira el último commit "Precios del", no la última corrida: una corrida que se salteó no cuenta), no hace nada.
+#  - a las 08:07, 12:07, 16:07 y 20:07 la pide el Worker de Cloudflare (worker/cron.js), que es puntual;
+#  - por horario de GitHub, como respaldo, cada 3 horas: GitHub arranca las programadas con horas de atraso y se saltea muchas
+#    (el 05/12, agendado cada hora, corrió una sola vez entre las 12:34 y las 00:46).
+#  En los dos casos automáticos, si ya hubo una actualización de precios hace menos de 3,5 horas (se mira el último commit
+#  "Precios del", no la última corrida: una corrida que se salteó no cuenta), no hace nada.
 # También se puede correr a mano desde la pestaña Actions.
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "37 */3 * * *"
   workflow_run:
     workflows: ["Importar precios manuales"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      origen:
+        description: "Quién la pide (cloudflare = el horario del Worker; vacío = a mano, corre siempre)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -30,13 +37,13 @@ jobs:
     steps:
       - name: ¿Ya se actualizó hace poco?
         id: reciente
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.origen == 'cloudflare'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           ult=$(gh api "repos/$GITHUB_REPOSITORY/commits?per_page=60" --jq '[.[] | select(.commit.message | startswith("Precios del"))][0].commit.committer.date')
-          if [ -n "$ult" ] && [ $(( $(date +%s) - $(date -d "$ult" +%s) )) -lt 18000 ]; then
-            echo "Ya hubo una actualización a las $ult (hace menos de 5 horas): esta no hace falta."
+          if [ -n "$ult" ] && [ $(( $(date +%s) - $(date -d "$ult" +%s) )) -lt 12600 ]; then
+            echo "Ya hubo una actualización a las $ult (hace menos de 3,5 horas): esta no hace falta."
             echo "saltar=1" >> "$GITHUB_OUTPUT"
           fi
 
